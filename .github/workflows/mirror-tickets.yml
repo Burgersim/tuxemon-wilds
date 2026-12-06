@@ -1,0 +1,65 @@
+# Copies every ticket of this public repository (and its comments, edits,
+# closing and reopening) into the private development repository, as an
+# issue labelled "tester" with a link back. The private repository's own
+# workflow (tester-tickets.yml there) closes and reopens the public ticket
+# when its copy is closed or reopened.
+#
+# Needs the secret MIRROR_TOKEN: a fine-grained token with Issues read and
+# write on this repository and the development repository, nothing else.
+# Ticket texts are only ever handled as data inside the script (never put
+# into a shell command), since anyone can write them.
+name: Mirror tickets
+
+on:
+  issues:
+    types: [opened, edited, closed, reopened]
+  issue_comment:
+    types: [created]
+
+permissions: {}
+
+concurrency:
+  group: mirror-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    if: ${{ !github.event.issue.pull_request }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        env:
+          DEVELOPMENT_REPO: Burgersim/tuxemon-survival
+        with:
+          github-token: ${{ secrets.MIRROR_TOKEN }}
+          script: |
+            const [owner, repo] = process.env.DEVELOPMENT_REPO.split('/');
+            const ticket = context.payload.issue;
+            const here = `${context.repo.owner}/${context.repo.repo}#${ticket.number}`;
+            const marker = `<!-- public-ticket: ${here} -->`;
+            const title = `[Tester #${ticket.number}] ${ticket.title}`;
+            const body = `${marker}\nTicket ${ticket.html_url} by ${ticket.user.login}:\n\n${ticket.body || ''}`;
+            const copies = await github.paginate(github.rest.issues.listForRepo,
+              {owner, repo, labels: 'tester', state: 'all', per_page: 100});
+            const copy = copies.find(issue => (issue.body || '').includes(marker));
+
+            if (context.eventName === 'issue_comment') {
+              if (!copy) return;
+              const comment = context.payload.comment;
+              await github.rest.issues.createComment({owner, repo, issue_number: copy.number,
+                body: `${comment.user.login} wrote (${comment.html_url}):\n\n${comment.body || ''}`});
+              return;
+            }
+            if (!copy) {
+              if (context.payload.action === 'closed') return;
+              await github.rest.issues.create({owner, repo, title, body, labels: ['tester']});
+              return;
+            }
+            if (context.payload.action === 'edited') {
+              await github.rest.issues.update({owner, repo, issue_number: copy.number, title, body});
+            } else if (context.payload.action === 'closed' && copy.state !== 'closed') {
+              await github.rest.issues.update({owner, repo, issue_number: copy.number, state: 'closed',
+                state_reason: ticket.state_reason === 'not_planned' ? 'not_planned' : 'completed'});
+            } else if (context.payload.action === 'reopened' && copy.state !== 'open') {
+              await github.rest.issues.update({owner, repo, issue_number: copy.number, state: 'open'});
+            }

@@ -1,0 +1,49 @@
+name: Bug report
+description: Something in the game or on the server doesn't work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing! English or German, whatever is easier for you. One problem per ticket, please.
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+      description: The title screen shows it in its corner (for example v0.6.0-alpha.8).
+      placeholder: v0.6.0-alpha.8
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Where did you play?
+      options:
+        - Windows
+        - Linux
+        - Android
+        - Several
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do just before?
+      description: The steps that lead to it, as far as you remember. Can you make it happen again?
+  - type: input
+    id: where
+    attributes:
+      label: Where in the world?
+      description: A town, a route, a cave layer, a menu ...
+  - type: textarea
+    id: pictures
+    attributes:
+      label: Screenshots, videos or the log
+      description: Drag files in here. On Windows the log is in %APPDATA%\Godot\app_userdata\tuxemon-survival\logs.

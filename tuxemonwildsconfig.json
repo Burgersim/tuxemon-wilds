@@ -616,8 +616,8 @@
     "FieldName": "ServerDownloadURL",
     "InputType": "url",
     "IncludeInCommandLine": false,
-    "DefaultValue": "https://github.com/Burgersim/tuxemon-wilds-amp/releases/latest/download/tuxemon-survival-server-linux.zip",
-    "Placeholder": "https://github.com/Burgersim/tuxemon-wilds-amp/releases/latest/download/tuxemon-survival-server-linux.zip",
+    "DefaultValue": "https://github.com/Burgersim/tuxemon-wilds/releases/latest/download/tuxemon-survival-server-linux.zip",
+    "Placeholder": "https://github.com/Burgersim/tuxemon-wilds/releases/latest/download/tuxemon-survival-server-linux.zip",
     "EnumValues": {}
   },
   {
@@ -629,8 +629,8 @@
     "FieldName": "ServerDownloadURLWindows",
     "InputType": "url",
     "IncludeInCommandLine": false,
-    "DefaultValue": "https://github.com/Burgersim/tuxemon-wilds-amp/releases/latest/download/tuxemon-survival-server-windows.zip",
-    "Placeholder": "https://github.com/Burgersim/tuxemon-wilds-amp/releases/latest/download/tuxemon-survival-server-windows.zip",
+    "DefaultValue": "https://github.com/Burgersim/tuxemon-wilds/releases/latest/download/tuxemon-survival-server-windows.zip",
+    "Placeholder": "https://github.com/Burgersim/tuxemon-wilds/releases/latest/download/tuxemon-survival-server-windows.zip",
     "EnumValues": {}
   }
 ]

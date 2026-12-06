@@ -1,12 +1,18 @@
-# Tuxemon Wilds for AMP
+# Tuxemon Wilds
 
-A template for [AMP](https://cubecoders.com/AMP) (CubeCoders' Generic Module) to run a
-**Tuxemon Wilds** dedicated server: monster catching, building and survival in an open
-world, played together. The game is in an alpha.
+**Tuxemon Wilds** is a game of monster catching, building and survival in an open world,
+played together on a server. It is in an alpha. This repository holds the dedicated
+server's releases, a template to run it with AMP, and the testers' tickets.
 
-## Use it
+## Found a bug? Have an idea?
+Open a [ticket](https://github.com/Burgersim/tuxemon-wilds/issues/new/choose) (a GitHub account is needed)
+and pick "Bug report" or "Idea or feedback". English or German, whatever is easier.
+
+## Run a server with AMP
+A template for [AMP](https://cubecoders.com/AMP) (CubeCoders' Generic Module).
+
 1. In AMP: **Configuration -> Instance Deployment**, add the configuration repository
-   `Burgersim/tuxemon-wilds-amp:main`, press **Fetch**, reload the page.
+   `Burgersim/tuxemon-wilds:main`, press **Fetch**, reload the page.
 2. **Create Instance**, choose **Tuxemon Wilds**, then **Manage** it.
 3. On its status page press **Update**: AMP downloads the newest server from this
    repository's releases.

@@ -254,6 +254,19 @@
     "EnumValues": {}
   },
   {
+    "DisplayName": "Region name",
+    "Category": "Tuxemon Wilds:stadia_controller",
+    "Subcategory": "World:globe:2",
+    "Description": "The home region's name, shown when you arrive there and on the world map (packs can bring regions of their own). Empty: a name made from the seed.",
+    "Keywords": "region,name",
+    "FieldName": "region_name",
+    "InputType": "text",
+    "ParamFieldName": "region_name",
+    "IncludeInCommandLine": true,
+    "DefaultValue": "",
+    "EnumValues": {}
+  },
+  {
     "DisplayName": "Day length",
     "Category": "Tuxemon Wilds:stadia_controller",
     "Subcategory": "Survival:local_fire_department:3",

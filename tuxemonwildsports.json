@@ -1,0 +1,9 @@
+[
+  {
+    "Protocol": "UDP",
+    "Port": 7777,
+    "Ref": "ServerPort",
+    "Name": "Game Port",
+    "Description": "The game, encrypted (ENet with DTLS). Players connect here."
+  }
+]

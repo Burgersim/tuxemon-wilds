@@ -105,6 +105,19 @@
     }
   },
   {
+    "DisplayName": "World folder",
+    "Category": "Tuxemon Wilds:stadia_controller",
+    "Subcategory": "World:globe:2",
+    "Description": "The folder under worlds/ the world is saved in. Another name starts another world (or goes back to one); deleting the folder resets the world. Logins stay. Takes effect after a restart.",
+    "Keywords": "world,name",
+    "FieldName": "world_name",
+    "InputType": "text",
+    "ParamFieldName": "world_name",
+    "IncludeInCommandLine": true,
+    "DefaultValue": "world",
+    "EnumValues": {}
+  },
+  {
     "DisplayName": "Land",
     "Category": "Tuxemon Wilds:stadia_controller",
     "Subcategory": "World:globe:2",
@@ -119,22 +132,6 @@
       "plain": "One landmass",
       "seas": "Landmasses and seas",
       "continents": "Separate continents"
-    }
-  },
-  {
-    "DisplayName": "More biomes",
-    "Category": "Tuxemon Wilds:stadia_controller",
-    "Subcategory": "World:globe:2",
-    "Description": "The newer biomes, like the autumn forest. Off for worlds from before they existed: they change the land everywhere. Takes effect after a restart.",
-    "Keywords": "more,biomes",
-    "FieldName": "more_biomes",
-    "InputType": "checkbox",
-    "ParamFieldName": "more_biomes",
-    "IncludeInCommandLine": true,
-    "DefaultValue": "true",
-    "EnumValues": {
-      "False": "false",
-      "True": "true"
     }
   },
   {
@@ -371,7 +368,7 @@
     "DisplayName": "Wild monsters in tall grass",
     "Category": "Tuxemon Wilds:stadia_controller",
     "Subcategory": "Wild Monsters:pets:4",
-    "Description": "Spots: visible rustling spots. Random: a monster jumps out while walking. Both. Takes effect after a restart.",
+    "Description": "Spots: wild monsters walk around where they live. Random: a monster jumps out while walking. Both. Takes effect after a restart.",
     "Keywords": "grass,encounters",
     "FieldName": "grass_encounters",
     "InputType": "enum",
@@ -465,38 +462,6 @@
     "IncludeInCommandLine": true,
     "DefaultValue": "",
     "EnumValues": {}
-  },
-  {
-    "DisplayName": "Wild spots call out",
-    "Category": "Tuxemon Wilds:stadia_controller",
-    "Subcategory": "Wild Monsters:pets:4",
-    "Description": "Now and then a wild spot calls out with its monster's cry, so whoever knows the cries can tell what hides there. Off: only the scanner tells.",
-    "Keywords": "spot,cries",
-    "FieldName": "spot_cries",
-    "InputType": "checkbox",
-    "ParamFieldName": "spot_cries",
-    "IncludeInCommandLine": true,
-    "DefaultValue": "false",
-    "EnumValues": {
-      "False": "false",
-      "True": "true"
-    }
-  },
-  {
-    "DisplayName": "Visible wild monsters",
-    "Category": "Tuxemon Wilds:stadia_controller",
-    "Subcategory": "Wild Monsters:pets:4",
-    "Description": "Wild monsters walk around where they live, as themselves, instead of rustling grass or dust. Everyone sees what a spot is without scanning.",
-    "Keywords": "wild,visible",
-    "FieldName": "wild_visible",
-    "InputType": "checkbox",
-    "ParamFieldName": "wild_visible",
-    "IncludeInCommandLine": true,
-    "DefaultValue": "false",
-    "EnumValues": {
-      "False": "false",
-      "True": "true"
-    }
   },
   {
     "DisplayName": "Claiming gyms",

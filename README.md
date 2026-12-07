@@ -1,8 +1,15 @@
 # Tuxemon Wilds
 
 **Tuxemon Wilds** is a game of monster catching, building and survival in an open world,
-played together on a server. It is in an alpha. This repository holds the dedicated
-server's releases, a template to run it with AMP, and the testers' tickets.
+played together on a server. It is in an alpha. This repository holds the releases
+(the game for Windows, Linux and Android, and the dedicated server), a template to run
+the server with AMP, and the testers' tickets.
+
+## Get the game
+Download it from the [newest release](https://github.com/Burgersim/tuxemon-wilds/releases/latest):
+`...-setup.exe` for Windows, the `.AppImage` or `.flatpak` for Linux, the `.apk` for
+Android. The game tells you on its title screen when a new version is out, and the
+Windows setup and the AppImage update themselves.
 
 ## Found a bug? Have an idea?
 Open a [ticket](https://github.com/Burgersim/tuxemon-wilds/issues/new/choose) (a GitHub account is needed)

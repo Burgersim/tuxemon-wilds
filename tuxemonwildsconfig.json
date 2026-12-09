@@ -570,6 +570,22 @@
     "MaxValue": "600"
   },
   {
+    "DisplayName": "Eggs need a capture device",
+    "Category": "Tuxemon Wilds:stadia_controller",
+    "Subcategory": "Players:groups:5",
+    "Description": "An egg only hatches once its trainer carries a capture device for it. Off: without one, the baby comes in a plain tuxeball.",
+    "Keywords": "egg,needs,device",
+    "FieldName": "egg_needs_device",
+    "InputType": "checkbox",
+    "ParamFieldName": "egg_needs_device",
+    "IncludeInCommandLine": true,
+    "DefaultValue": "false",
+    "EnumValues": {
+      "False": "false",
+      "True": "true"
+    }
+  },
+  {
     "DisplayName": "King Alphur",
     "Category": "Tuxemon Wilds:stadia_controller",
     "Subcategory": "Players:groups:5",

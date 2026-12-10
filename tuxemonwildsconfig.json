@@ -21,7 +21,7 @@
     "FieldName": "description",
     "InputType": "text",
     "ParamFieldName": "description",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "A Tuxemon Wilds server",
     "EnumValues": {}
   },
@@ -34,7 +34,7 @@
     "FieldName": "registration",
     "InputType": "enum",
     "ParamFieldName": "registration",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "admin",
     "EnumValues": {
       "admin": "Admins only",
@@ -67,7 +67,7 @@
     "FieldName": "lan_discovery",
     "InputType": "checkbox",
     "ParamFieldName": "lan_discovery",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "true",
     "EnumValues": {
       "False": "false",
@@ -83,7 +83,7 @@
     "FieldName": "logo",
     "InputType": "text",
     "ParamFieldName": "logo",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "server_logo.png",
     "EnumValues": {}
   },
@@ -96,7 +96,7 @@
     "FieldName": "world_type",
     "InputType": "enum",
     "ParamFieldName": "world_type",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "trainers_dream",
     "EnumValues": {
       "wilderness": "Wilderness",
@@ -113,7 +113,7 @@
     "FieldName": "world_name",
     "InputType": "text",
     "ParamFieldName": "world_name",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "world",
     "EnumValues": {}
   },
@@ -126,7 +126,7 @@
     "FieldName": "land",
     "InputType": "enum",
     "ParamFieldName": "land",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "continents",
     "EnumValues": {
       "plain": "One landmass",
@@ -138,12 +138,12 @@
     "DisplayName": "World seed",
     "Category": "Tuxemon Wilds:stadia_controller",
     "Subcategory": "World:globe:2",
-    "Description": "The number the world is generated from. A new seed gives a new world: changes and buildings no longer fit. Takes effect after a restart. Empty: the seed already in server.cfg (0 on a new server).",
+    "Description": "The number the world is generated from. 0: a new world gets a random seed and keeps it. Another seed for a world that exists gives it other land: changes and buildings no longer fit. Takes effect after a restart. Empty: the world keeps the seed it has (0 on a new server).",
     "Keywords": "world,seed",
     "FieldName": "world_seed",
     "InputType": "text",
     "ParamFieldName": "world_seed",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "",
     "EnumValues": {},
     "SkipIfEmpty": true,
@@ -158,7 +158,7 @@
     "FieldName": "world_width",
     "InputType": "number",
     "ParamFieldName": "world_width",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "0",
     "EnumValues": {},
     "MinValue": "0",
@@ -173,7 +173,7 @@
     "FieldName": "world_height",
     "InputType": "number",
     "ParamFieldName": "world_height",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "0",
     "EnumValues": {},
     "MinValue": "0",
@@ -188,7 +188,7 @@
     "FieldName": "wrap_x",
     "InputType": "checkbox",
     "ParamFieldName": "wrap_x",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "false",
     "EnumValues": {
       "False": "false",
@@ -204,7 +204,7 @@
     "FieldName": "wrap_y",
     "InputType": "checkbox",
     "ParamFieldName": "wrap_y",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "false",
     "EnumValues": {
       "False": "false",
@@ -220,7 +220,7 @@
     "FieldName": "biome_scale",
     "InputType": "text",
     "ParamFieldName": "biome_scale",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "1.0",
     "EnumValues": {}
   },
@@ -233,7 +233,7 @@
     "FieldName": "village_name",
     "InputType": "text",
     "ParamFieldName": "village_name",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "",
     "EnumValues": {}
   },
@@ -246,7 +246,7 @@
     "FieldName": "league_name",
     "InputType": "text",
     "ParamFieldName": "league_name",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "",
     "EnumValues": {}
   },
@@ -259,7 +259,20 @@
     "FieldName": "region_name",
     "InputType": "text",
     "ParamFieldName": "region_name",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
+    "DefaultValue": "",
+    "EnumValues": {}
+  },
+  {
+    "DisplayName": "Starting items",
+    "Category": "Tuxemon Wilds:stadia_controller",
+    "Subcategory": "World:globe:2",
+    "Description": "What a new player's bag holds, as a list like \"tuxeball:5, scanner\". Empty: nothing.",
+    "Keywords": "start,items",
+    "FieldName": "start_items",
+    "InputType": "text",
+    "ParamFieldName": "start_items",
+    "IncludeInCommandLine": false,
     "DefaultValue": "",
     "EnumValues": {}
   },
@@ -272,7 +285,7 @@
     "FieldName": "day_minutes",
     "InputType": "text",
     "ParamFieldName": "day_minutes",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "24.0",
     "EnumValues": {}
   },
@@ -285,7 +298,7 @@
     "FieldName": "sleep_share",
     "InputType": "text",
     "ParamFieldName": "sleep_share",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "0.5",
     "EnumValues": {}
   },
@@ -298,7 +311,7 @@
     "FieldName": "deadly_hunger",
     "InputType": "checkbox",
     "ParamFieldName": "deadly_hunger",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "true",
     "EnumValues": {
       "False": "false",
@@ -314,7 +327,7 @@
     "FieldName": "deadly_temperature",
     "InputType": "checkbox",
     "ParamFieldName": "deadly_temperature",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "true",
     "EnumValues": {
       "False": "false",
@@ -330,7 +343,7 @@
     "FieldName": "faint_drop",
     "InputType": "enum",
     "ParamFieldName": "faint_drop",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "half",
     "EnumValues": {
       "nothing": "Nothing",
@@ -347,7 +360,7 @@
     "FieldName": "backpack_days",
     "InputType": "text",
     "ParamFieldName": "backpack_days",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "2.0",
     "EnumValues": {}
   },
@@ -360,7 +373,7 @@
     "FieldName": "faint_money_loss",
     "InputType": "text",
     "ParamFieldName": "faint_money_loss",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "0.2",
     "EnumValues": {}
   },
@@ -373,7 +386,7 @@
     "FieldName": "grass_encounters",
     "InputType": "enum",
     "ParamFieldName": "grass_encounters",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "spots",
     "EnumValues": {
       "spots": "Spots",
@@ -390,7 +403,7 @@
     "FieldName": "level_zone_size",
     "InputType": "number",
     "ParamFieldName": "level_zone_size",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "48",
     "EnumValues": {},
     "MinValue": "0",
@@ -405,7 +418,7 @@
     "FieldName": "night_levels",
     "InputType": "number",
     "ParamFieldName": "night_levels",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "3",
     "EnumValues": {},
     "MinValue": "0",
@@ -420,7 +433,7 @@
     "FieldName": "pair_chance",
     "InputType": "text",
     "ParamFieldName": "pair_chance",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "0.1",
     "EnumValues": {}
   },
@@ -433,7 +446,7 @@
     "FieldName": "horde_chance",
     "InputType": "text",
     "ParamFieldName": "horde_chance",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "0.02",
     "EnumValues": {}
   },
@@ -446,7 +459,7 @@
     "FieldName": "always_aggressive",
     "InputType": "text",
     "ParamFieldName": "always_aggressive",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "",
     "EnumValues": {}
   },
@@ -459,7 +472,7 @@
     "FieldName": "never_aggressive",
     "InputType": "text",
     "ParamFieldName": "never_aggressive",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "",
     "EnumValues": {}
   },
@@ -472,7 +485,7 @@
     "FieldName": "gym_claims",
     "InputType": "enum",
     "ParamFieldName": "gym_claims",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "league",
     "EnumValues": {
       "league": "League winners",
@@ -489,7 +502,7 @@
     "FieldName": "trade_machine",
     "InputType": "checkbox",
     "ParamFieldName": "trade_machine",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "true",
     "EnumValues": {
       "False": "false",
@@ -505,7 +518,7 @@
     "FieldName": "site_friends_build",
     "InputType": "checkbox",
     "ParamFieldName": "site_friends_build",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "false",
     "EnumValues": {
       "False": "false",
@@ -521,7 +534,7 @@
     "FieldName": "map_sharing",
     "InputType": "checkbox",
     "ParamFieldName": "map_sharing",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "true",
     "EnumValues": {
       "False": "false",
@@ -537,7 +550,7 @@
     "FieldName": "quest_days",
     "InputType": "text",
     "ParamFieldName": "quest_days",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "7.0",
     "EnumValues": {}
   },
@@ -550,7 +563,7 @@
     "FieldName": "rift_hours",
     "InputType": "text",
     "ParamFieldName": "rift_hours",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "8.0",
     "EnumValues": {}
   },
@@ -563,7 +576,7 @@
     "FieldName": "pvp_turn_seconds",
     "InputType": "number",
     "ParamFieldName": "pvp_turn_seconds",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "120",
     "EnumValues": {},
     "MinValue": "10",
@@ -578,7 +591,7 @@
     "FieldName": "egg_needs_device",
     "InputType": "checkbox",
     "ParamFieldName": "egg_needs_device",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "false",
     "EnumValues": {
       "False": "false",
@@ -594,7 +607,7 @@
     "FieldName": "alpha_guide",
     "InputType": "checkbox",
     "ParamFieldName": "alpha_guide",
-    "IncludeInCommandLine": true,
+    "IncludeInCommandLine": false,
     "DefaultValue": "true",
     "EnumValues": {
       "False": "false",

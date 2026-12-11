@@ -29,7 +29,7 @@
     "DisplayName": "Registration",
     "Category": "Tuxemon Wilds:stadia_controller",
     "Subcategory": "Server:dns:1",
-    "Description": "Admins only: accounts are made with /adduser. Open: anyone can join and picks a name and password. With approval: like open, but an admin online lets each newcomer in.",
+    "Description": "Who may make an account. Admins only: newcomers need an invite code (or an account from /adduser). Open: anyone can join and picks a name. With approval: like open, but an admin online lets each newcomer in; an invite code skips that.",
     "Keywords": "registration",
     "FieldName": "registration",
     "InputType": "enum",
@@ -40,6 +40,22 @@
       "admin": "Admins only",
       "open": "Open",
       "approval": "With approval"
+    }
+  },
+  {
+    "DisplayName": "Players make invite codes",
+    "Category": "Tuxemon Wilds:stadia_controller",
+    "Subcategory": "Server:dns:1",
+    "Description": "Every player may make invite codes for friends in the Account menu. Off: only admins.",
+    "Keywords": "player,invites",
+    "FieldName": "player_invites",
+    "InputType": "checkbox",
+    "ParamFieldName": "player_invites",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "true",
+    "EnumValues": {
+      "False": "false",
+      "True": "true"
     }
   },
   {

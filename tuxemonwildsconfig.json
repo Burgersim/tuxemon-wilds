@@ -306,6 +306,38 @@
     "EnumValues": {}
   },
   {
+    "DisplayName": "Weather",
+    "Category": "Tuxemon Wilds:stadia_controller",
+    "Subcategory": "Survival:local_fire_department:3",
+    "Description": "Rain, storms, snow, fog, sandstorms and heat drift over the land. They change the temperature, water fields and help some elements in battle.",
+    "Keywords": "weather",
+    "FieldName": "weather",
+    "InputType": "checkbox",
+    "ParamFieldName": "weather",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "true",
+    "EnumValues": {
+      "False": "false",
+      "True": "true"
+    }
+  },
+  {
+    "DisplayName": "Seasons",
+    "Category": "Tuxemon Wilds:stadia_controller",
+    "Subcategory": "Survival:local_fire_department:3",
+    "Description": "Spring, summer, autumn and winter, 14 game days each. Winters are cold in mild lands, hot lands get a rainy and a dry season; crops and drying follow.",
+    "Keywords": "seasons",
+    "FieldName": "seasons",
+    "InputType": "checkbox",
+    "ParamFieldName": "seasons",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "true",
+    "EnumValues": {
+      "False": "false",
+      "True": "true"
+    }
+  },
+  {
     "DisplayName": "Sleepers to skip the night",
     "Category": "Tuxemon Wilds:stadia_controller",
     "Subcategory": "Survival:local_fire_department:3",

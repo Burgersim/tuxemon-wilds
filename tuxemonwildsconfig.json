@@ -542,6 +542,57 @@
     }
   },
   {
+    "DisplayName": "Taking over gyms",
+    "Category": "Tuxemon Wilds:stadia_controller",
+    "Subcategory": "Players:groups:5",
+    "Description": "Whoever holds every badge of a further continent's league may challenge one of its gym leaders to a takeover battle and lead the gym on a win. Never on the home continent.",
+    "Keywords": "gym,takeover",
+    "FieldName": "gym_takeover",
+    "InputType": "checkbox",
+    "ParamFieldName": "gym_takeover",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "true",
+    "EnumValues": {
+      "False": "false",
+      "True": "true"
+    }
+  },
+  {
+    "DisplayName": "Further continents",
+    "Category": "Tuxemon Wilds:stadia_controller",
+    "Subcategory": "Players:groups:5",
+    "Description": "What the continents beyond home are. League: gyms with leaders and a hall with Stars and a Champion, as at home. Open: towns whose gyms stand empty to claim. Wilderness: no towns but the harbour town. Meant for a new world: it changes the continents nobody reached yet. Takes effect after a restart.",
+    "Keywords": "continent,kinds",
+    "FieldName": "continent_kinds",
+    "InputType": "enum",
+    "ParamFieldName": "continent_kinds",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "mixed",
+    "EnumValues": {
+      "mixed": "Leagues and open, mixed",
+      "leagues": "Only leagues",
+      "open_gyms": "Only open gyms",
+      "mixed_wild": "Leagues, open and wilderness",
+      "all_wild": "Only wilderness"
+    }
+  },
+  {
+    "DisplayName": "Levels on further continents",
+    "Category": "Tuxemon Wilds:stadia_controller",
+    "Subcategory": "Players:groups:5",
+    "Description": "Keep rising: wild monsters, gyms and Stars get stronger with every ship from home. Start low again: every continent starts at the levels of home. Takes effect after a restart.",
+    "Keywords": "continent,levels",
+    "FieldName": "continent_levels",
+    "InputType": "enum",
+    "ParamFieldName": "continent_levels",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "continue",
+    "EnumValues": {
+      "continue": "Keep rising",
+      "fresh": "Start low again"
+    }
+  },
+  {
     "DisplayName": "Monster trades need a machine",
     "Category": "Tuxemon Wilds:stadia_controller",
     "Subcategory": "Players:groups:5",

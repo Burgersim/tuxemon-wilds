@@ -11,6 +11,11 @@ Download it from the [newest release](https://github.com/Burgersim/tuxemon-wilds
 Android. The game tells you on its title screen when a new version is out, and the
 Windows setup and the AppImage update themselves.
 
+## For Tuxemon
+[`for-tuxemon/`](for-tuxemon/) holds follower sprites for all 393 Tuxemon and German
+names and descriptions, made from Tuxemon's designs and given back to the Tuxemon project
+(CC BY-SA 4.0).
+
 ## Found a bug? Have an idea?
 Open a [ticket](https://github.com/Burgersim/tuxemon-wilds/issues/new/choose) (a GitHub account is needed)
 and pick "Bug report" or "Idea or feedback". English or German, whatever is easier.

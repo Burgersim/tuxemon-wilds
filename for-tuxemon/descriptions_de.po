@@ -1,0 +1,1181 @@
+# German species descriptions for Tuxemon, in the msgid form of mods/tuxemon/l18n/*/LC_MESSAGES/base.po.
+# CC BY-SA 4.0, Burgersim (Tuxemon Wilds). See README.md.
+
+msgid "aardart_description"
+msgstr "Es zählt jede Ameise, die es je gefressen hat, und feiert runde Zahlen."
+
+msgid "aardorn_description"
+msgstr "Gleich nach der Geburt setzt man es in einen Ameisenhaufen, aus dem es sich herausfressen muss."
+
+msgid "abesnaki_description"
+msgstr "Jedes Gesicht hat ein anderes Muster, und manche sagen, die Zeichen ergäben Wörter einer toten Sprache."
+
+msgid "agnidon_description"
+msgstr "Am liebsten läuft es auf allen vieren. Um Türen zu öffnen, Bäume umzustoßen oder etwas zu halten, stellt es sich aber auch auf zwei Beine."
+
+msgid "agnigon_description"
+msgstr "Man nennt es einen „falschen Drachen“: Es sieht zwar aus wie einer, stammt aber von einer ganz anderen Linie urzeitlicher Reptilien ab."
+
+msgid "agnite_description"
+msgstr "Es ist verspielt, muss aber früh lernen, sein Feuer im Zaum zu halten."
+
+msgid "allagon_description"
+msgstr "Es fühlt sich von Relikten aus dem Metall seiner Vorfahren angezogen und holt sie sich notfalls mit Gewalt zurück."
+
+msgid "altie_description"
+msgstr "Altie schwebte in einer Blase zur Erde herab. Seit die Blase geplatzt ist, schwebt es höchstens ein paar Meter hoch."
+
+msgid "ambuwl_description"
+msgstr "Das Ei in seinem Beutel schlüpft nie. Stattdessen sondert es ein köstliches Getränk ab, das neue Kraft gibt."
+
+msgid "ampystoma_description"
+msgstr "Mit seiner Warnfärbung dürfte es eigentlich niemanden überraschen können. Doch im trüben Wasser, in dem es jagt, bleibt es unsichtbar, bis es sich zeigen will. Bei Gewitter geht es gern an Land."
+
+msgid "angesnow_description"
+msgstr "Wer sich in eisiger Wildnis verirrt und überlebt, erzählt oft von einer geheimnisvollen Gegenwart, die ihn führte, selbst als der Schnee zu dicht war, um etwas zu sehen."
+
+msgid "angrito_description"
+msgstr "Es versteht nicht, warum Menschen Wut und Hass empfinden, und doch spürt Angrito diese Regungen auch."
+
+msgid "anoleaf_description"
+msgstr "Es hält die Pflanzen in seiner Nähe für seine Geschwister."
+
+msgid "anu_description"
+msgstr "Man sagt, es wandert durch die Träume anderer, auf der Suche nach seiner verlorenen Liebe."
+
+msgid "apeoro_description"
+msgstr "Die Könige alter Zeiten haben ihre Seelen mit Geisteskraft in diese goldenen Rechenmaschinen übertragen. Nun leben sie darin weiter, können sich nicht mitteilen und träumen noch immer von Weltreichen."
+
+msgid "araignee_description"
+msgstr "Besserwisser, die sagen, alle Spinnen hätten acht Beine, werden bei Araignee seltsam still."
+
+msgid "arthrobolt_description"
+msgstr "Es ist ihm unangenehm, Mütterchen und Bolzer Befehle zu geben, also läuft es meistens davon. Dann aber sagt den beiden niemand mehr, was zu tun ist."
+
+msgid "askylpaws_description"
+msgstr "Es gilt als Vorbote von Unheil und erscheint oft in Zeiten großer Not. Deshalb geben ihm manche die Schuld am Unglück."
+
+msgid "asudopt_description"
+msgstr "Der Legende nach hat Asudopt die Welt erschaffen und wird sie eines Tages zerstören. Bis dahin legt es die Gesetze des Universums fest."
+
+msgid "av8r_description"
+msgstr "Scheint die Sonne, kann es so weit und so hoch fliegen, wie es will."
+
+msgid "axolightl_description"
+msgstr "Mit seinem leuchtenden Schwanz zeigt es Fischen in der Tiefe, wo sie sicher Unterschlupf finden."
+
+msgid "b_ver_1_description"
+msgstr "Gebaut für all die Momente, in denen etwas von einem Roboter gebissen werden muss."
+
+msgid "babysnitch_description"
+msgstr "Das wütende Babysnitch stürzt sich in den Angriff, meist ohne viel auszurichten. Doch Vorsicht: Wer über seine Mühe lacht, den jagt es, sobald es zu einem Baddrscratch herangewachsen ist."
+
+msgid "baddrscratch_description"
+msgstr "Das zornige Baddrscratch ist ein furchterregender Jäger und lässt nicht von seiner Beute ab, selbst wenn ihm der sichere Tod droht."
+
+msgid "bamboon_description"
+msgstr "Es kämpft mit seinem Bambusstab, der ihm auch beim Balancieren hilft."
+
+msgid "banling_description"
+msgstr "Jedes Banling wartet auf einen heimatlosen Geist, der sich in seinen Zweigen einnistet."
+
+msgid "bansaken_description"
+msgstr "Bei Einbruch der Dämmerung erwachen die Geister in Bansaken. Unartige Kinder, die zu lange aufbleiben, holen sie gern zu sich."
+
+msgid "banvengeance_description"
+msgstr "Banvengeance will seine eigene Nacht machen: Aus seinen kriechenden Wurzeln wachsen neue Bäume, die das Licht verschlucken und andere Pflanzen ersticken."
+
+msgid "baobaraffe_description"
+msgstr "In seinem riesigen Körper speichert es Unmengen Wasser, um weite Strecken durch heiße, trockene Wüsten zu wandern. Es teilt sein Wasser auch mit durstigen Wesen. Hat es keins mehr, ist es ganz dünn."
+
+msgid "baoby_description"
+msgstr "Sie ziehen von Fluss zu Fluss, um Wasser zu trinken und zu speichern. Die belaubten Hörnchen auf seinem Kopf verbergen bewegliche Spitzen, die wie eine Wünschelrute wirken. In Dürrezeiten folgen viele Wesen einem Baoby."
+
+msgid "bedoo_description"
+msgstr "Es verschluckt seine Opfer im Ganzen und schickt sie für ein paar Stunden in tiefen Schlaf, während es sich an ihren Träumen labt. Oft wachen sie dabei aus Versehen nie wieder auf."
+
+msgid "beenstalker_description"
+msgstr "Was ihm an Verstand und Anmut fehlt, macht es mit Begeisterung und Gutmütigkeit wett. Es verscheucht mit Vergnügen Ungeziefer, tut ihm aber nie etwas."
+
+msgid "bewhich_description"
+msgstr "Hält Behexe den Atem an, kann es als schöner, wenn auch unheimlicher Mensch erscheinen."
+
+msgid "bigfin_description"
+msgstr "Auf seinem Rücken lebt ein ganzes Ökosystem, deshalb versucht es, nicht unterzutauchen."
+
+msgid "birdee_description"
+msgstr "Es frisst alles. Ob es Fleisch oder Samen lieber mag, hängt davon ab, was es in seiner Jugend erlebt hat."
+
+msgid "birdling_description"
+msgstr "Wer es nicht besser weiß, glaubt, es trage sein eigenes Ei auf dem Rücken. Dabei bewacht es ein viel wichtigeres Ei."
+
+msgid "bishosand_description"
+msgstr "Läusand ist fasziniert von religiösen und spirituellen Zeichen und sammelt sie gern, versteht aber vermutlich keines davon."
+
+msgid "blasdoor_description"
+msgstr "Türminator schützen, wen sie mögen, hinter ihrer undurchdringlichen Masse. Ungebetene Eindringlinge zermahlen sie zwischen ihren Stahlzähnen, und Maschinen machen sie zu Schrott."
+
+msgid "bolt_description"
+msgstr "Ist ein Bolzer in der Nähe, zieht sich ein Mütterchen fester zusammen und sprüht mehr Funken."
+
+msgid "boltnu_description"
+msgstr "Es gräbt die meiste Zeit Gänge in den Boden und ist von den ständigen Erschütterungen dabei immer etwas benommen."
+
+msgid "botbot_description"
+msgstr "Ein Universalroboter, den man für jeden Zweck umbauen kann."
+
+msgid "boxali_description"
+msgstr "Mit seinem langen blauen Umhang gleitet Boxali über den Boden und vollführt Kunststücke und Angriffe aus der Luft."
+
+msgid "boxorox_description"
+msgstr "Je dümmer es wird, desto härter wird sein steinerner Körper."
+
+msgid "brachifor_description"
+msgstr "Brachifor kann ohne Essen auskommen, wenn es sich gar nicht bewegt."
+
+msgid "breem_description"
+msgstr "Nachts sticht es Früchte an, um neue Duggot hineinzulegen. Tagsüber gibt es sich als gewöhnliche Biene aus."
+
+msgid "brewdin_description"
+msgstr "Es entsteht in vernachlässigten, einst kostbaren Töpfen und ähnlichen Schätzen. Es heißt, wer es zum Lächeln bringt, dem erfüllt es Wünsche."
+
+msgid "bricgard_description"
+msgstr "Kommt der Winter, baut sich ein Ziegeling einen schützenden Kokon aus Ziegeln gegen Raubtiere."
+
+msgid "brickhemoth_description"
+msgstr "Vorsicht, wenn man gegen das Nest eines Bollwacht tritt: Ein kräftiger Stoß ist genau das, was das Tuxemon braucht, um als Kastelloss hervorzubrechen."
+
+msgid "brumi_description"
+msgstr "Vernachlässigte Besen werden manchmal von Brumi gestohlen."
+
+msgid "budaye_description"
+msgstr "Mit ein bisschen aufmunterndem Maunzen und Winken bringt es jede Gruppe dazu, zum Wohl aller an einem Strang zu ziehen."
+
+msgid "bugnin_description"
+msgstr "Sein Schwert ist eigentlich ein Fühler, den es eigens dafür wachsen lässt und dann abbricht."
+
+msgid "bumbulus_description"
+msgstr "Bumbulus hüllt sich in eine Rauchwolke, um wie eine echte Wolke auszusehen. Seinen wahren Körper hat noch niemand gesehen."
+
+msgid "burrlock_description"
+msgstr "Klettling heftet sich gern an Vorbeigehende, um sich von Ort zu Ort tragen zu lassen."
+
+msgid "bursa_description"
+msgstr "Gewöhnliches Feuer ist ihm zu schlicht, es erzeugt nur das Feuer des Geistes."
+
+msgid "cacaburr_description"
+msgstr "Klettaktus versorgt viele Bestäuber wie Purzummel und Samenfresser wie Meisling."
+
+msgid "cackleen_description"
+msgstr "Manche sagen, Cackleen sei ein besessenes Kind, andere, es sei der verirrte Geist eines Mädchens."
+
+msgid "cairfrey_description"
+msgstr "Ein fröhliches Möbelstück, das eines Morgens aufgewacht ist und beschlossen hat, die Welt zu erkunden."
+
+msgid "caper_description"
+msgstr "Kaprizicke spielen und tollen miteinander im Schaum eiskalter Bergflüsse herum."
+
+msgid "capinyah_description"
+msgstr "Erst nach hartem Training im Dschungel, beim Stemmen von Baumstämmen und Flussfelsen, wird aus einem Capiti ein Capinyah."
+
+msgid "capiti_description"
+msgstr "Es sieht aus wie ein Baby, aber man hat schon Exemplare gefunden, die Hunderte Jahre alt waren."
+
+msgid "carcharock_description"
+msgstr "Die uralten Instinkte von Carcharock passen nicht in die heutige Welt, in der der Geruch von Pharfan und das Brüllen von Pantherafira die vertrauten Klänge seiner Heimat ersetzt haben."
+
+msgid "cardiling_description"
+msgstr "Niemand rechnet damit, dass es Feuer speit, bis es das tut."
+
+msgid "cardinale_description"
+msgstr "Es hasst alle Raubtiere aus tiefstem Herzen und zieht gegen sie und ihre Jungen in den Krieg, wann immer es kann."
+
+msgid "cardiwing_description"
+msgstr "Sein Gesang ist wunderschön, aber kaum jemand traut sich, einen explosiven Singvogel zu halten."
+
+msgid "cataspike_description"
+msgstr "Es lernt das Kämpfen durch Zuschauen. Sich selbst überlassen, spießt es mit seinem Stachel Müll auf."
+
+msgid "cateye_description"
+msgstr "Es heißt, es blinzle einmal im Jahr, zu Ehren des Sommerendes."
+
+msgid "chenipode_description"
+msgstr "Will es verreisen, beißt es sich an Schnürsenkeln und Hosenbeinen fest."
+
+msgid "cherubat_description"
+msgstr "Diese neugierigen Fledermäuse zieht es zu Verliebten und ihren starken Gefühlen. Unbeaufsichtigte Blumensträuße und Pralinenschachteln tragen sie davon und bauen daraus ihr Nest."
+
+msgid "chibiro_description"
+msgstr "Man findet es in Wäldern und auf Feldern, wo man es oft für eine Rübe hält."
+
+msgid "chickadee_description"
+msgstr "Scheint ihm eine Gefahr harmloser als eine andere, ruft Meisling länger und öfter „Di“."
+
+msgid "chillimp_description"
+msgstr "Angeblich lebt es auf verschneiten Berggipfeln, aber ein scharfes Foto von ihm gibt es bis heute nicht."
+
+msgid "chloragon_description"
+msgstr "Es schlüpft, wenn man ein uraltes Ei in fruchtbare Erde pflanzt. Sind die Eier aufgebraucht, wird es keine Chloragon mehr geben."
+
+msgid "chromeye_description"
+msgstr "Chromaug wurde gebaut, um zu beobachten und zu lernen, wie Menschen denken und fühlen."
+
+msgid "claymorior_description"
+msgstr "Es heißt, nur eines von tausend könne als Regalance über die Claymorior herrschen."
+
+msgid "coaldiak_description"
+msgstr "Dieser Bär kann alles in Brand setzen und aus allem Blut ziehen."
+
+msgid "cobarett_description"
+msgstr "Es hüllt sich in dichten, wallenden Rauch, um leicht durch dichtes Gestrüpp zu gleiten. Der Rauch kommt von seiner glühend heißen Körpertemperatur, so heiß, dass ihm Flammenzungen aus dem Maul schießen."
+
+msgid "cochini_description"
+msgstr "Es ist so klug und aufmerksam wie ein dreijähriges Kind. Und es schmeckt köstlich."
+
+msgid "cocrune_description"
+msgstr "Wie es sich auch dreht, das blutrote Auge sieht dich immer an."
+
+msgid "cohldrabi_description"
+msgstr "Es kommt in kalten, verschneiten Gegenden unter der Erde zur Welt und lernt innerhalb weniger Wochen fliegen."
+
+msgid "coleorus_description"
+msgstr "Es gibt es seit Millionen Jahren, und es hat sich nie verändert."
+
+msgid "conglolem_description"
+msgstr "Das Gel ist längst ausgetrocknet, aber Conglolem macht weiter."
+
+msgid "conifrost_description"
+msgstr "Wenn es niest, geht eine Lawine ab. Und es hat ständig Schnupfen."
+
+msgid "conileaf_description"
+msgstr "Was man in seine Kanne legt, wird zerkleinert und eingelegt. So hält sich Essen, ohne zu verderben."
+
+msgid "coppi_description"
+msgstr "Die Blüten von Coppi sind überraschend bitter und stinken, aber man braucht sie zum Bierbrauen und für Arzneien."
+
+msgid "coproblight_description"
+msgstr "Es entstand aus dem Kot urzeitlicher Tuxemon und nutzte die Knochensplitter darin zur Verteidigung."
+
+msgid "corvix_description"
+msgstr "Es bewehrt seine Flügel mit Knochensplittern seiner Opfer."
+
+msgid "cowpignon_description"
+msgstr "Manche trocknen es und essen es als Stärkungsmittel."
+
+msgid "crankus_description"
+msgstr "Von Gipfel zu Gipfel hört man Grantbock einander anmeckern, in Streitereien, die erst mit der Schneeschmelze im Frühling enden."
+
+msgid "criniotherme_description"
+msgstr "Tagsüber glänzt seine Mähne, bei Sonnenuntergang wird sie groß und rot, und nachts weht sie als Asche davon."
+
+msgid "crustagu_description"
+msgstr "Aus seinen Scheren schießt es spitze, giftige Stacheln, um alle zu verscheuchen, die seine Unterwasserkolonien bedrohen."
+
+msgid "dandicub_description"
+msgstr "Kaum ist ein Wurf geboren, schweben die Jungen in alle Welt davon und sehen ihre Familie nie wieder."
+
+msgid "dandylion_description"
+msgstr "Es bekommt nur ein einziges Mal im Leben Junge. Danach wandert es durch die Welt und sucht sie."
+
+msgid "dankush_description"
+msgstr "Ein Dankush kann verhindern, dass es verbrennt, indem es die Luft anhält. Dann quillt aus jedem Blatt dicker Rauch."
+
+msgid "delfeco_description"
+msgstr "Mit seinem stromlinienförmigen Körper gleitet es schnell durchs Wasser, und seine ausgeklügelten Jagdstrategien zeigen, wie klug es ist. Trotz seiner Größe ist es verspielt und hängt sehr an seinem Trainer."
+
+msgid "demosnow_description"
+msgstr "Dämoschnee lockt Wanderer mit Versprechen von Ruhm und Abenteuer gern tiefer in die Wildnis, als gut für sie ist."
+
+msgid "devidin_description"
+msgstr "Ein Urzeitreptil, das wieder zum Leben erwachte und beschloss, der Dinosaurier zu werden, für den es ohnehin alle halten."
+
+msgid "devidra_description"
+msgstr "Wer genau hinsieht, entdeckt das hauchfeine Fell, das verrät: Es spielt nur teuflisch geschickt einen Dinosaurier."
+
+msgid "deviraptor_description"
+msgstr "Das einzelne Federpaar auf seinem Kopf ist falsch und deutet auf seine teuflische wahre Natur hin."
+
+msgid "dinoflop_description"
+msgstr "Dinoflop dreht sich gern blitzschnell weg, damit die Schläge der Angreifer auf seinem gepanzerten, stacheligen Rücken landen."
+
+msgid "djinnbo_description"
+msgstr "Viele halten es für einen Menschen, der in einem Feuer umgekommen ist. Dabei waren es seine Verwandten."
+
+msgid "doctsky_description"
+msgstr "Die kleine Hyäne will sich nur um andere kümmern, hat aber einen schlechten Ruf, seit sie in einem Film den Bösewicht spielte."
+
+msgid "dollfin_description"
+msgstr "Jedes folgt einem Schiff von Hafen zu Hafen und erkundet so die Welt."
+
+msgid "dracune_description"
+msgstr "Tagsüber rührt es sich nicht, aber nachts kann es zappeln und beißen."
+
+msgid "dragarbor_description"
+msgstr "Spürt es, dass sein Leben zu Ende geht, wandert es zu einem Friedhof und pflanzt sich dort ein. Die Blüte an seinem Schwanz wächst für immer weiter."
+
+msgid "drashimi_description"
+msgstr "Es liegt am Boden, duftet köstlich und verführt Monster, hineinzubeißen. Doch kommen sie näher, beißt es zuerst."
+
+msgid "drokoro_description"
+msgstr "Einst hatte es eine Familie. Doch es fraß seine Eltern, es fraß seine Kinder, es fraß seinen Partner und schließlich alle seiner Art."
+
+msgid "duggot_description"
+msgstr "Will ein Purzummel Fruchtsaft trinken, kann sich ein Duggot an ihm festbeißen und sein Gehirn übernehmen."
+
+msgid "dune_pincher_description"
+msgstr "Diese Einsiedler wickeln sich in das, was gerade zur Hand ist. In der Wüste sind das die Leichentücher längst verstorbener Pharaonen."
+
+msgid "dynastor_description"
+msgstr "Dynastor ist ein riesiges Insekt mit einem dicken Panzer und auffälligen Flügeln den Rücken entlang. Seine Kiefer zerknacken Stahl."
+
+msgid "eaglace_description"
+msgstr "Hebt es ab, bilden sich Wolken. Schlägt es mit den Flügeln, fällt Hagel."
+
+msgid "elofly_description"
+msgstr "Allein ist ein Kauzling geduldig und weise. Im großen Schwarm wird es aber gewalttätig und unberechenbar."
+
+msgid "elostorm_description"
+msgstr "Es herrscht als König oder Königin über sein Volk und hat große Pläne."
+
+msgid "elowind_description"
+msgstr "Als Leutnant der Kauzling-Familie hütet es den Schwarm und hält ihn beisammen."
+
+msgid "embazook_description"
+msgstr "Es wurde für den Krieg abgerichtet und kennt kein anderes Leben."
+
+msgid "embra_description"
+msgstr "Es frisst alles, was es kriegen kann, um so groß zu werden, dass es sich zu einem Ruption entwickelt."
+
+msgid "enduros_description"
+msgstr "Enduros ist ein angriffslustiger Raufbold, der nie zurückhält. Außerhalb des Rings ist es aber recht gesellig."
+
+msgid "equill_description"
+msgstr "Seine Verbitterung verwandelt es. Seine Hässlichkeit versteckt es im Dunkeln."
+
+msgid "eruptibus_description"
+msgstr "Schmiede arbeiten mit ihm zusammen und erhitzen ihr Metall in seinem Krater."
+
+msgid "erythroskyte_description"
+msgstr "Es ist freundlich, doch sein riesiger Spritzenschwanz verscheucht trotzdem viele."
+
+msgid "eskipup_description"
+msgstr "Schon als Welpe zieht es Lasten von einer Tonne."
+
+msgid "exapode_description"
+msgstr "Es winkt mit den Beinen, um aufzufallen, doch meistens rennen die Leute einfach weg."
+
+msgid "exclawvate_description"
+msgstr "Man sieht sie oft auf Baustellen, wo sie mit ihren riesigen Händen und dem Schwanz Erde und Schutt schaufeln. Unter ihnen sitzen Raupenketten, die ihnen auf Schutthaufen Halt geben."
+
+msgid "eyenemy_description"
+msgstr "Es ernährt sich von schönen Aussichten und anderen großartigen Anblicken."
+
+msgid "eyesore_description"
+msgstr "Es erinnert sich an alles, was es je gesehen hat, nur nicht an die Reihenfolge."
+
+msgid "fancair_description"
+msgstr "Lässt jemand seinen Ventilator laufen, obwohl er ihn nicht braucht, erwacht der Ventilator zum Leben und fliegt zum Fenster hinaus, um jemanden zu finden, der wirklich Abkühlung braucht."
+
+msgid "ferricran_description"
+msgstr "Einst war es am ganzen Körper mit Schuppen aus Adamant bedeckt und hatte Flügel aus Mithril."
+
+msgid "firomenis_description"
+msgstr "Nach den vielen Jahren als Merlicun sind diese Tuxemon groß und zäh. Ihre Kiefer zermalmen Bäume und Knochen, und sie fliegen kräftig genug, um Menschen zu tragen."
+
+msgid "flacono_description"
+msgstr "Es kennt keine Angst vor Gegnern und greift Feinde jeder Größe ohne Zögern an."
+
+msgid "flambear_description"
+msgstr "Man kann ihm an der Spur aus gekochten Beerensträuchern und gebratenen Forellen folgen, die es hinterlässt."
+
+msgid "flisces_description"
+msgstr "Es gleitet über die Wasseroberfläche und bleibt unbemerkt, bis es mit einem kräftigen Sprung seine scharfen Flossen einsetzt."
+
+msgid "flounce_description"
+msgstr "Flounce kann stur und eigenbrötlerisch sein und pfeift auf alle Regeln, solange man ihm keinen guten Grund gibt."
+
+msgid "flummack_description"
+msgstr "Flummack will nicht mehr gegessen werden, sondern selbst essen, und sogar andere Flummbi und Flummack schmecken ihm."
+
+msgid "flummby_description"
+msgstr "Ein Forscher erfand Flummbi, weil er fand, Essen, das gegessen werden will, sei moralischer. Es springt jedem in den Mund, der es essen könnte."
+
+msgid "fluoresfin_description"
+msgstr "Bei Gefahr drängen sich mehrere Fluoresse zusammen und erzeugen ein grelles Licht, das Raubfische blendet."
+
+msgid "fluttaflap_description"
+msgstr "Es ernährt sich von Unreinheiten. Wen es aussaugt, dem gibt es gereinigtes Blut zurück."
+
+msgid "foofle_description"
+msgstr "Ist eines in Gefahr, hören alle Fuffel seine Rufe, wo auch immer sie sind."
+
+msgid "fordin_description"
+msgstr "Bei Gefahr rollt es sich zu einer Kugel zusammen und hüpft davon."
+
+msgid "forturtle_description"
+msgstr "Es erhitzt seinen Panzer und liest die Zukunft aus den Rissen, die dabei entstehen."
+
+msgid "foxfire_description"
+msgstr "Seine Jungen findet man in Feuern, die über Nacht heruntergebrannt sind. Woher sie kommen, weiß niemand."
+
+msgid "fribbit_description"
+msgstr "Es heißt, es sei einmal ein Junge gewesen, der an einem gefrorenen Laternenpfahl geleckt hat."
+
+msgid "frondly_description"
+msgstr "Mit seinem Greifschwanz kann es alles, sogar Hände schütteln und Obst pflücken."
+
+msgid "frostuce_description"
+msgstr "Mit etwas Grünem, das im Schneesturm Walzer tanzt, rechnet kaum jemand."
+
+msgid "fruitera_description"
+msgstr "Früchtel ist gierig nach Obst und schleppt so viel, wie es tragen kann. Erschreckt man es, lässt es alles fallen, sammelt es wieder ein und rennt erst dann weg."
+
+msgid "furnursus_description"
+msgstr "Furnursus sind freundlich und vergessen oft, dass ihr Körper zu heiß ist, um ihn zu berühren."
+
+msgid "fuzzina_description"
+msgstr "Braucht das Kind, das ein Flauschel zurückgelassen hat, es wieder, wird es zu Flauschina und beschützt mutig die Kleinen und Schwachen."
+
+msgid "fuzzlet_description"
+msgstr "Ist kein Kind mehr da, das mit seinen Spielsachen spielt, erwachen sie manchmal zum Leben."
+
+msgid "galasces_description"
+msgstr "Galasces kann seine Form verzerren, um Beute zu umschließen, die so groß ist wie es selbst."
+
+msgid "galnec_description"
+msgstr "Es gräbt sich tief in den heißen Wüstensand ein, nur sein steinerner Schwanz schaut heraus. Ein ganzes Rudel sieht aus wie ein Steingarten."
+
+msgid "gastronium_description"
+msgstr "Gastronium kann fast alles fressen, mag aber schwere, radioaktive Stoffe am liebsten."
+
+msgid "gectile_description"
+msgstr "Es ist so flink und leicht, dass es über Blätter laufen kann."
+
+msgid "ghosteeth_description"
+msgstr "Es lächelt, weil es weiß, wie jeder, dem es begegnet, einmal sterben wird."
+
+msgid "gliffary_description"
+msgstr "Ein schelmisches Feenwesen, das man selten sieht. Es versammelt sich an Pilzkreisen und schmilzt mit Eifer Eisen."
+
+msgid "glombroc_description"
+msgstr "Es speichert seine Erinnerungen in seiner steinigen Schale. Fallen Stücke ab, wird es vergesslich."
+
+msgid "glomon_description"
+msgstr "Eine Bakterienkolonie, die in einem weggeworfenen Arzthandschuh zu neuem Leben erwachte. Es kann aus seinem Rücken heraussehen."
+
+msgid "golnagi_description"
+msgstr "Die Schuppen von Golnagi leuchten, sodass es in der Morgen- und Abenddämmerung, seinen liebsten Jagdzeiten, im Wasser fast unsichtbar ist."
+
+msgid "gourda_description"
+msgstr "Bei Wettbewerben um das größte Kürbsel wurden schon welche eine Tonne schwer, aber gewöhnliche sind viel kleiner."
+
+msgid "graffiki_description"
+msgstr "Graffiki fühlen sich in Städten genauso zu Hause wie im Dschungel und markieren ihr Revier mit aufwendigen Bildern."
+
+msgid "grimachin_description"
+msgstr "Eine Spielzeugfirma hat es als Haustier gebaut, aber es war zu gefährlich."
+
+msgid "grinflare_description"
+msgstr "Man sagt, jedes von ihnen sei das wandelnde Herz eines Vulkans."
+
+msgid "grintot_description"
+msgstr "Ein Geleuchter oder Gringlut, das Wind und Wetter abgeschliffen haben."
+
+msgid "grintrock_description"
+msgstr "Es ernährt sich, indem es bei Gewitter draußen sitzt und darauf wartet, dass der Blitz einschlägt."
+
+msgid "grumpi_description"
+msgstr "Hat ein Grumpi einen erst einmal gepackt, kommt man von seinem klebrigen Körper nicht mehr los."
+
+msgid "gryfix_description"
+msgstr "Eine Rüstung aus Knochen schützt Gryfix vor allem bis auf die stärksten Angriffe."
+
+msgid "gupphire_description"
+msgstr "Die Schuppen von Gupphire glitzern wunderschön. Fischer, die eines sehen, glauben, dass sie das ganze Jahr Glück haben werden."
+
+msgid "gupphish_description"
+msgstr "Guppfisch schwimmt am liebsten im Schwarm und ist deshalb bei Trainern beliebt, denen Teamgeist wichtig ist."
+
+msgid "hampotamos_description"
+msgstr "Es knabbert an Rinocereed und befreit es von abgestorbener Haut, Moos und Unkraut."
+
+msgid "happito_description"
+msgstr "Warum können Menschen nicht immer glücklich sein? Happito gibt ihnen genau das, was sie wollen, auch wenn es nicht das ist, was sie brauchen."
+
+msgid "hatchling_description"
+msgstr "Wenn ein Ei nicht schlüpfen und sein nächstes Leben beginnen will, wird daraus ein Schlüpfling."
+
+msgid "hectapod_description"
+msgstr "Bläst es seine Kuppel auf, treibt es an die Meeresoberfläche oder sogar durch Nebel und Wolken."
+
+msgid "helipi_description"
+msgstr "Mit einem Flügel kommt es durch Drehen weiter als mit zweien, kann dafür aber schlecht zielen."
+
+msgid "heronquak_description"
+msgstr "Wilderer halten den Kristall auf seiner Brust für einen Diamanten. Doch er schmilzt, sobald man ihn vom Körper entfernt."
+
+msgid "hissiorite_description"
+msgstr "Am Halsansatz strömt überhitztes Gas aus, das seinen Körper umhüllt und ihn wie einen Heißluftballon ein paar Zentimeter über den Boden schweben lässt. So kommt es schnell voran, sogar über Wasser."
+
+msgid "hoarse_description"
+msgstr "Es sieht aus wie ein Bauernhoftier, wurde aber von seinem Besitzer schlecht behandelt."
+
+msgid "hoarseshoo_description"
+msgstr "Das ist, was übrig bleibt, wenn der Schatten eines Equill dessen Körper gefressen hat."
+
+msgid "hoodoll_description"
+msgstr "Manchmal sticht es sich selbst eine Nadel hinein, um seine Feinde zu verfluchen, aber hinterher sieht man keinen Unterschied."
+
+msgid "hotline_description"
+msgstr "Diese neugierigen Wesen springen sehr weit und stoßen einen seltsam blechernen Schrei aus, dem ihre Beute nicht entkommt, egal wie weit sie rennt."
+
+msgid "houndice_description"
+msgstr "Schlittund liebt Schlittenfahren, kann aber auch verschüttete Wanderer unter dem Schnee erschnüffeln."
+
+msgid "howl_description"
+msgstr "Hinter dem albernen Äußeren steckt große Weisheit. Wenn es sie nur mitteilen könnte, doch aus ihm kommen nur Schuhus und Geheul."
+
+msgid "hydrone_description"
+msgstr "Es nutzt eine Versuchstechnik, die aus Wasser Energie gewinnt."
+
+msgid "ignibus_description"
+msgstr "Bei Gefahr zieht es sich in seinen Panzer zurück und kühlt sich mit Dampf stark ab. Dann hält man es leicht für einen Stein."
+
+msgid "imbrickcile_description"
+msgstr "Ziegeling hausen in einem einzigen Ziegelstein und kommen nur heraus, um ihn zu stemmen und stärker zu werden."
+
+msgid "incandesfin_description"
+msgstr "Sein ganzer Körper ist gewaltig gewachsen, sein Licht aber ist genau dasselbe geblieben."
+
+msgid "jelillow_description"
+msgstr "Wer seinen Kopf auf ein Schlummelee legt, fällt durch dessen geleeartige Haut in tiefen Schlaf. Menschen mit Schlafproblemen hilft dieses Monster."
+
+msgid "jeluna_description"
+msgstr "Der Mond übt einen seltsamen Einfluss auf Jeluna aus: Diese fliegenden Quallen verändern im Lauf eines Monats ihre Gestalt."
+
+msgid "jemuar_description"
+msgstr "Auf seinem Rücken wachsen die Edelsteine, die dort zu finden waren, wo es geboren wurde. Deshalb gibt es über Diamantadern große Miesel-Zuchtstätten."
+
+msgid "joulraton_description"
+msgstr "In seinem statisch geladenen Borstenfell bleiben Samen, Blüten und Federn hängen, die es frisst oder für sein Nest nutzt."
+
+msgid "k9_description"
+msgstr "Ein hilfsbereiter Begleiter, der eine Tonne ziehen kann."
+
+msgid "katacoon_description"
+msgstr "Während der Verpuppung verharrt es in Meditationshaltung und bewegt sich nur, um nach Feinden zu stechen."
+
+msgid "katapill_description"
+msgstr "Es kommt kämpfend zur Welt: Es muss sich aus seiner Eischale boxen, sonst bleibt es darin gefangen."
+
+msgid "kernel_description"
+msgstr "Kernel ist ein Kernbaustein des Monstersystems (Zwinger) und des Gegenstandssystems (Spind) und die zentrale Schnittstelle zwischen der Hardware des Computers und den Prozessen darauf. Seine Erbauer nennen es JAS-KERI-BIT."
+
+msgid "knightsand_description"
+msgstr "Springsand bewacht die Sandburgen, in denen Bausand wohnen, ist aber miserabel darin, selbst welche zu bauen."
+
+msgid "knindling_description"
+msgstr "Jeden Funken eines Feuersteins päppelt Zündling fröhlich zu einem Feuer auf."
+
+msgid "komodraw_description"
+msgstr "Mit seinen Krallen schnitzt es sich eine Feuerwaffe aus Holz, mit der es kraftvoll aus der Ferne angreift."
+
+msgid "komoduel_description"
+msgstr "So mancher Übeltäter hat schon die Stadt verlassen, nur weil er den Umriss eines nahenden Duellaran gesehen hat."
+
+msgid "konuit_description"
+msgstr "Mancherorts nennt man Konuit den Fallbär und glaubt, es lasse sich auf ahnungslose Köpfe herabfallen."
+
+msgid "kroki_description"
+msgstr "Kroki verbringt die meiste Zeit im seichten Wasser und schnappt mit seinen kräftigen Kiefern nach Beute."
+
+msgid "krokivip_description"
+msgstr "Dieses giftige Krokodil lauert gern im Wasser auf Beute. Je näher seine Entwicklung rückt, desto größere Gewässer sucht es sich."
+
+msgid "lambert_description"
+msgstr "Seine Eltern legen es in eine Nuss und schicken es hinaus in die Welt."
+
+msgid "lapinou_description"
+msgstr "Als Zankaninchen zu beliebten Haustieren wurden, gewöhnten sie sich ans Leben im Haus und verloren ihre Streitlust."
+
+msgid "legko_description"
+msgstr "Lange dachte man, es habe keine Beine. Dabei sind seine Blätter verkümmerte Gliedmaßen."
+
+msgid "legoplaste_description"
+msgstr "Seine Gestalt ist sehr wandelbar. Es jagt, indem es wahllos Ranken ausstreckt, um nahe Beute zu erschnuppern oder zu ertasten."
+
+msgid "lendos_description"
+msgstr "Verheddern sich zwei Ungesicht, verschmelzen sie zu einem einzigen Lendos."
+
+msgid "lesmagu_description"
+msgstr "Es kriecht über den Meeresboden und sucht harte Ritzen und Spalten, in denen es sich versteckt, bis ihm seine Schale wächst."
+
+msgid "lettice_description"
+msgstr "Kaltes Wetter bündelt die Kraft und Lebensenergie von Frierisée."
+
+msgid "leviadile_description"
+msgstr "Mit seiner gewaltigen Größe und seinen giftigen Kiefern beherrscht Leviadil die Tiefsee."
+
+msgid "lightmare_description"
+msgstr "Es lauert in den Tiefen des Meeres und lockt ahnungslose Beute mit seinem Licht direkt in sein riesiges Maul."
+
+msgid "loliferno_description"
+msgstr "Es heißt, das Feuer von Loliferno lasse sich nicht löschen. Trotz seiner Macht ist es verspielt und tanzt gern zwischen den Flammen, die es entfacht."
+
+msgid "lucifice_description"
+msgstr "Ist es der Wind, der durch die Bäume heult, oder ruft Lucifice die dunklen Geister der Nacht zur Jagd?"
+
+msgid "lunight_description"
+msgstr "Lunacht ist der Wächter der Nacht und kann den Mond und seine Phasen lenken."
+
+msgid "manosting_description"
+msgstr "Es treibt über die Dächer der Städte und denkt über Haie nach."
+
+msgid "marvantis_description"
+msgstr "Nach der Entwicklung erinnern nur noch die roten Verzierungen an seine frühere Tarnung."
+
+msgid "marvillar_description"
+msgstr "Marvillar gibt sich mit seinem Geruch als Ameisenlarve aus. So bringt es Scarlant und Myrmison dazu, es zu füttern, und frisst alle, die misstrauisch werden."
+
+msgid "masknake_description"
+msgstr "Hat es Angst oder ist es angriffslustig, zeigt es mit dem Schwanz ein wunderschönes Muster."
+
+msgid "mauai_description"
+msgstr "Mauai überlässt sich ganz den Geistern verlorener Krieger, die in seiner Waffe gefangen sind."
+
+msgid "medipup_description"
+msgstr "Wittern Medipup eine Krankheit, hüpfen sie herbei und stupsen das kranke Wesen an. Ihre feuchten Nasen helfen, aber manche Patienten wurden schon von einem allzu begeisterten Rudel plattgedrückt."
+
+msgid "medushock_description"
+msgstr "Es hält sich meist fern vom Ufer und ist gegenüber Menschen angriffslustig. Mit seinen Nesseln betäubt es seine Beute. Also Vorsicht beim Schwimmen."
+
+msgid "megafruitera_description"
+msgstr "Es beherrscht sich etwas besser als früher und vergrößert erst sein Nest, wenn es mehr Obst unterbringen muss."
+
+msgid "memnomnom_description"
+msgstr "Es heißt, jede Maske trage das Gesicht eines anderen toten Königs."
+
+msgid "merlicun_description"
+msgstr "Merlicun ist ein zähes Insekt, das in Angriff wie Abwehr gleich gut ist. Sie sammeln sich in den Baumkronen uralter Wälder und fressen Früchte und Blätter."
+
+msgid "metesaur_description"
+msgstr "Es stürzt sich gern in den Boden und hinterlässt Krater. Manchmal verschätzt es sich und landet in Bäumen, wo es riesige, gefährliche Waldbrände auslöst."
+
+msgid "metoxic_description"
+msgstr "Metoxic dient manchmal als Fahne auf Bausand-Burgen und stößt überall giftige Dämpfe aus."
+
+msgid "miaownolith_description"
+msgstr "Es kann die Sprache der Menschen sprechen, aber nur, um rätselhafte Sprüche aufzugeben."
+
+msgid "mingdyn_description"
+msgstr "Nur alle 12 Jahre wird ein einziges Mingdyn-Ei gelegt. Sein Fund kündigt im ganzen Land eine Zeit der Erneuerung und des Umbruchs an."
+
+msgid "moloch_description"
+msgstr "Es kann seine Haut hart oder weich machen, je nachdem, ob ihm Freund oder Feind gegenübersteht."
+
+msgid "mrmoswitch_description"
+msgstr "Diese frechen Roboter setzt man wegen ihres Fingerspitzengefühls ein, aber sie lieben Streiche."
+
+msgid "myrmison_description"
+msgstr "Myrmison-Königinnen schwärmen an schwülen Tagen aus, um neue Kolonien zu gründen. Für sie ist das eine sehr gefährliche Zeit."
+
+msgid "mystikapi_description"
+msgstr "Der Speichel von Mystikapi verstärkt übersinnliche Kräfte. Es leckt sich Augen und Ohren, um seine Sinne zu schärfen."
+
+msgid "narcileaf_description"
+msgstr "Hat ein Scheubel einen Garten wieder zum Blühen gebracht, verwandelt es sich und heimst stolz den Ruhm dafür ein."
+
+msgid "nebufin_description"
+msgstr "Nebufin sieht engelhaft aus, aber der Schein trügt: Es ist ein Räuber."
+
+msgid "ned_description"
+msgstr "Ned hat eine Rivalität mit Konuit, aber Konuit verschläft die meisten ihrer Streitereien."
+
+msgid "neutrito_description"
+msgstr "Neutrito fühlt nichts. Die perfekte Maschine?"
+
+msgid "nimbulex_description"
+msgstr "Nimbulex kleidet sich in Funken und Gewitterwolken, um seinen empfindlichen inneren Kern zu schützen."
+
+msgid "ninjasmine_description"
+msgstr "Mit seinen zwei Giftschwertern vergiftet es Gegner im Handumdrehen."
+
+msgid "noctalo_description"
+msgstr "Es lebt nur an Orten, die Menschen verlassen haben: in Burgen, auf Friedhöfen und in der Kanalisation."
+
+msgid "noctula_description"
+msgstr "Es frisst Früchte, Pipis fressen Käfer. Deshalb kommen sie sich nicht in die Quere, obwohl sie dicht beieinander leben."
+
+msgid "nostray_description"
+msgstr "Es riecht alles im Meer, egal wie weit entfernt."
+
+msgid "novaquarius_description"
+msgstr "Ein Novaquarius-Stich bringt Unvorsichtige ins Krankenhaus, aber manche Meeresschildkröten sind immun dagegen und knabbern sie an."
+
+msgid "nudiflot_female_description"
+msgstr "Es frisst das Gift der Meerestiere, von denen es lebt, und speichert es in sich."
+
+msgid "nudiflot_male_description"
+msgstr "Greift man es an, brechen seine gefiederten Fühler ab und verwirren den Angreifer."
+
+msgid "nudikill_description"
+msgstr "Man nennt sie Dunkle Bischöfe, weil ihr Kopf an eine Bischofsmütze erinnert."
+
+msgid "nudimind_description"
+msgstr "Es träumt von Meeren unter anderen Himmeln."
+
+msgid "nuenflu_description"
+msgstr "In den Wintermonaten kuschelt es sich in Häuser und verbreitet Krankheiten."
+
+msgid "nut_description"
+msgstr "In den großen Schiffen, die über die Ozeane fahren, liefern Tausende Mütterchen und Bolzer Strom und halten die Stahlplatten zusammen."
+
+msgid "octabode_description"
+msgstr "Oktabode wohnen in uralten Gefäßen und Fundstücken und träumen vom Leben derer, die sie einst benutzt haben."
+
+msgid "ouroboutlet_description"
+msgstr "Der Kreislauf bündelt Energie und erzeugt eine neue Art Strom: Kummerblitz."
+
+msgid "pairagrim_description"
+msgstr "Ein Kopf von Paargrimm sucht immer nach Beute, während sich der andere darauf konzentriert, in rasendem Tempo zu fliegen."
+
+msgid "pairagrin_description"
+msgstr "Die junge Form von Paargrimm ist meist fröhlich. Es kann kaum fliegen, bis seine beiden Köpfe lernen zusammenzuarbeiten."
+
+msgid "pantherafira_description"
+msgstr "Jedes Mitglied des Rudels entzündet seine Mähne an einem gemeinsamen Feuer. Solange es brennt, teilen sie ihre Kraft."
+
+msgid "parappi_description"
+msgstr "Verletzt man Parappi, quillt Sirup heraus, der sich über seine Feinde legt, aushärtet und sie zu Bernstein macht."
+
+msgid "pawsand_description"
+msgstr "Bausand wohnen in Sandburgen und Sandtempeln, die Läusand und Turmsand gebaut haben. Manche davon sind in Wahrheit selbst ein Turmsand."
+
+msgid "pearamanca_description"
+msgstr "Pearamanca verkauft Versicherungen an unschuldige Leute, die nur Obst kaufen wollen. Das macht es zum furchterregendsten Monster von allen."
+
+msgid "pharavion_description"
+msgstr "Mit viel Mühe kann ein Trainer ein tollpatschiges Pharfan-Kalb zu seiner erwachsenen Form entwickeln, die trotz ihrer gewaltigen Größe anmutig schwebt."
+
+msgid "pharfan_description"
+msgstr "Am Wasserloch sorgt es dafür, dass seine Freunde Rinocereed und Hampotamos immer genug zu trinken haben."
+
+msgid "picc_description"
+msgstr "Es begleitet Taucher und versorgt sie mit dringend benötigtem Sauerstoff."
+
+msgid "pickoon_description"
+msgstr "Es hebt gern Dinge auf und stopft sie heimlich in seinen Schal."
+
+msgid "pigabyte_description"
+msgstr "Forscher fanden heraus, dass die besten Computer lebendige Bauteile haben."
+
+msgid "pilthropus_description"
+msgstr "Pilthropus lebte zur Zeit von Tuxemon wie Rhincus und war eines der ersten, das sich eigene Werkzeuge machen konnte."
+
+msgid "pipis_description"
+msgstr "Sein Ruf gilt als schlechtes Omen, dabei ist es ein sanftes Wesen."
+
+msgid "poinchin_description"
+msgstr "Poinchin nisten in Korallen und lassen sich mit Brot und Milch herauslocken."
+
+msgid "polyrock_description"
+msgstr "Es verkleidet sich als Menschenkind, um sich in Kampfsportschulen zu schleichen und von den Meistern zu lernen."
+
+msgid "possessun_description"
+msgstr "Ein Geist, der in einem toten Sorglossel wohnt."
+
+msgid "potturmeist_description"
+msgstr "Ein Topfergeist ist der Geist eines Toten, der in einem leeren Gefäß Zuflucht sucht. In alten Tempeln müssen Novizen diese Monster ablenken, damit sie wichtige Zeremonien nicht stören."
+
+msgid "potturney_description"
+msgstr "Bis ein Topfergeist erwachsen ist, hat seine schützende Urne ihre Form so verändert, dass sie keiner von Menschen gemachten Töpferei mehr gleicht. Manche behaupten, die Muster darauf seien Schriften aus ferner Zukunft."
+
+msgid "primordia_description"
+msgstr "Man munkelt, es sei der Urahn aller Tuxemon."
+
+msgid "propellercat_description"
+msgstr "Ist es eine neue Art oder nur das Haustier eines Erfinders?"
+
+msgid "prophetoise_description"
+msgstr "Sein himmlisches Feuer sehen Gegner selten kommen."
+
+msgid "puparmor_description"
+msgstr "Sein Kokon ist so hart, dass man ohnmächtig wird, wenn einem ein Kanokon auf den Kopf fällt. Früher hat man sie mit Kanonen und Katapulten verschossen."
+
+msgid "pyraminx_description"
+msgstr "Irgendwo im Land ist sein Grab versteckt. Erst wenn es das findet, kann es schlafen."
+
+msgid "pythock_description"
+msgstr "Mit seinen Schattenfiguren kämpft es schnell und treffsicher gegen seine Gegner. Es ist viel selbstbewusster und unterhält mit ihnen manchmal sogar kleine Kinder beim Puppentheater."
+
+msgid "pythonova_description"
+msgstr "Es ist jähzornig. In seiner Wut brennen die Flammen auf seinem Rücken heißer und sein Rauchschwanz wird dicker und länger. Mit ihm umschlingt und erstickt es sein Ziel."
+
+msgid "pythwire_description"
+msgstr "Wilde Kabython brachten den Erfinder der ersten Steckdose auf seine Idee."
+
+msgid "qetzlrokilus_description"
+msgstr "Es stürzt sich auf Gruppen anderer Dinosaurier-Tuxemon und verbrennt sie. Außerdem steckt es gern Wälder in Brand und streut die Asche ins Wasser, um es zu verderben."
+
+msgid "rabbitosaur_description"
+msgstr "Seine Tunnel sind weit verzweigt und breit, und zwischen den Bauen toben dort gewaltige Kriege."
+
+msgid "raccscal_description"
+msgstr "Auf dem Rücken trägt es einen sackartigen Schwanz, den es öffnen und schließen und sogar abnehmen und nach Feinden werfen kann."
+
+msgid "raptoucan_description"
+msgstr "Es ist gewaltig und angriffslustig, frisst aber nur Obst."
+
+msgid "regalance_description"
+msgstr "Es kann jederzeit eine Hellebarde herbeirufen."
+
+msgid "rhincus_description"
+msgstr "Es hat manches von einem Reptil und manches von einem Vogel."
+
+msgid "rhinocarpe_description"
+msgstr "Rhinocarpe verteidigen ihr Revier und rammen jeden mit dem Kopf voran, der ihren Korallenburgen zu nahe kommt."
+
+msgid "rinocereed_description"
+msgstr "Weil es so schnell wächst, hat es einen Bärenhunger, und es frisst nicht nur Pflanzen."
+
+msgid "rockat_description"
+msgstr "Trotz seines Gewichts sind seine Schritte lautlos."
+
+msgid "rockitten_description"
+msgstr "Seine winzigen Steinohren nutzt es zum Kuscheln."
+
+msgid "rooksand_description"
+msgstr "Wen Turmsand für würdig hält, den lässt es manchmal in seiner Sandburg wohnen. Alle anderen zerquetscht es."
+
+msgid "rosarin_description"
+msgstr "Es hat unglaublich viel Liebe zu geben und wünscht sich nur ein bisschen Zuneigung."
+
+msgid "ruffalo_description"
+msgstr "Ruffalo sind unglaublich stark und stürmen so schnell los, dass sie Bäume und kleine Häuser umwerfen."
+
+msgid "runesquito_description"
+msgstr "Das blutrote Zeichen ist Runesquito selbst. Der Rest ist nur eine Steinschale, auf der es mitreitet."
+
+msgid "ruption_description"
+msgstr "Sobald Embras Flamme heiß genug ist, hüllt sie den ganzen Körper ein und ersetzt ihn dabei praktisch."
+
+msgid "sadito_description"
+msgstr "Ist ein Mensch zu traurig, trägt Sadito diese Last für ihn."
+
+msgid "sampsack_description"
+msgstr "Ein Forscher wollte seine Persönlichkeiten trennen, hat aber seinen Körper gespalten."
+
+msgid "sampsage_description"
+msgstr "Ein Forscher nahm ein Mittel, das ihn tagsüber klug und nachts gewalttätig machte."
+
+msgid "sapragon_description"
+msgstr "Früher hatte jedes Element einen mächtigen Drachen, doch diese Wesen sind weniger geworden und heute selten."
+
+msgid "sapsnap_description"
+msgstr "Seine fürchterliche Wut schreckt ab, verraucht aber schnell."
+
+msgid "saurchin_description"
+msgstr "Nachts kommen Saurchin aus den Korallenriffen, um an Land größere Beute zu jagen."
+
+msgid "scarlant_description"
+msgstr "Sein schlimmster Feind ist Marvillar, das sich als Artgenosse ausgibt."
+
+msgid "sclairus_description"
+msgstr "Bleibt eine Ernte auf dem Feld stehen, sei es aus Faulheit oder durch ein Unglück, wird ihre Vogelscheuche zu einem finsteren, lebendigen Wesen."
+
+msgid "seirein_description"
+msgstr "Im Sumpf fühlt es sich einsam und leuchtet hell, um Wanderer anzulocken. Doch es ist schrecklich schüchtern und huscht davon, sobald jemand näher kommt."
+
+msgid "selket_description"
+msgstr "Sie lauern unter dem Sand und spüren ihre Beute an den Schwingungen ihrer Schritte."
+
+msgid "selmatek_description"
+msgstr "Die alten Könige der Wüste hielten Selmatek als Wachhunde und Jagdgefährten. Heute schützen sie ihre Gräber vor Grabräubern."
+
+msgid "seraphice_description"
+msgstr "Seraphice kann Momente großen Mutes und großer Freude in Eis einfrieren. Sie lagern in tiefen Gewölben unter den Bergen, für die Tage, an denen die Menschheit sie am meisten braucht."
+
+msgid "shammer_description"
+msgstr "In uralten Zeiten jagte es Rhincus unter aschgrauem Himmel."
+
+msgid "sharpfin_description"
+msgstr "Im Wasser ist es unsichtbar. Man sieht es nur, wenn es herausspringt, um Tiere vom Ufer in die Tiefe zu reißen."
+
+msgid "shelagu_description"
+msgstr "Es hält Angreifer fern, indem es seine stachelige Schale mit giftigem Schleim aus seinem Maul bespuckt."
+
+msgid "sheye_description"
+msgstr "Sheye werden von schweren Gedanken niedergedrückt. Düstere Trainer mögen sie wegen ihres finsteren Aussehens und ihres ernsten Wesens."
+
+msgid "shimmerain_description"
+msgstr "Man sagt, wenn ein Regenbogen über dem Wasser steht, laichen die Schimmeregen."
+
+msgid "shnark_description"
+msgstr "Schnark trägt das Fleisch seiner letzten Mahlzeit als Verkleidung, um sich an arglose Beute heranzumachen."
+
+msgid "shrab_description"
+msgstr "Befreit sich ein Sheye von seinen ständigen ernsten Gedanken, wird es zu einem Shrab, dessen Körper frei durch die Welt wandern kann."
+
+msgid "shull_description"
+msgstr "Shull muss weder essen noch sich bewegen, freut sich aber trotzdem über Leckerli und Zusatzfutter von seinem Lieblingsmenschen, vor allem wenn es oft in den Kampf geschickt wird."
+
+msgid "shybulb_description"
+msgstr "Wird ein Garten vernachlässigt, zieht ein Scheubel ein und pflegt still die welken Pflanzen."
+
+msgid "skwib_description"
+msgstr "Skwib treibt zufrieden durchs Meer und begutachtet Muscheln als mögliches Zuhause. Erst wenn es um sein Leben fürchten muss, entscheidet es sich endlich."
+
+msgid "slichen_description"
+msgstr "Ein Gel, das zum Leben erwachte und sich nun einen Körper aus Stein und Fels baut."
+
+msgid "sludgehog_description"
+msgstr "Es lebt im Müll und frisst ihn auch. Seine Stacheln wirken spitz, aber es kann sie nach Belieben weich machen."
+
+msgid "snaki_description"
+msgstr "Snaki ist eine Schlange, der Beine gewachsen sind, nachdem sie sich die Bewegungen von Echsen und Krokodilen abgeschaut hat."
+
+msgid "snarlon_description"
+msgstr "Es fliegt nicht, und doch berühren seine Füße nie den Boden. Der König der Widersprüche."
+
+msgid "snock_description"
+msgstr "Das schlangenartige Wesen versteckt sich unter seiner schützenden Socke. Erschrickt es, zappelt es kurz und bleibt dann reglos am Boden liegen, um nicht aufzufallen."
+
+msgid "snokari_description"
+msgstr "Beide Köpfe von Snokari sind sehr weise, aber sie sind sich nie einig."
+
+msgid "snowrilla_description"
+msgstr "Auf einsamen Hängen spielt es gern Fangen mit Skifahrern."
+
+msgid "sockeserp_description"
+msgstr "Eigentlich ein gefährlicher Gegner, doch ein Steckobra ist schnell erledigt, wenn es sich verheddert."
+
+msgid "solight_description"
+msgstr "Eine Schurkenbande plant, mit Solicht eine kleine Sonne zu erschaffen, um daraus einen neuen Planeten zu machen."
+
+msgid "spectera_description"
+msgstr "Diese Fledermaus mit Blattflügeln frisst alles, mag aber Obst am liebsten. Männchen und Weibchen kümmern sich gemeinsam um die Jungen."
+
+msgid "sphake_description"
+msgstr "Sphake löst manchmal kleine Erdbeben aus, die Bücher und Tassen lästigerweise aus dem Regal rütteln. Was herunterfällt, frisst es."
+
+msgid "spighter_description"
+msgstr "Es ist nicht fair, dass sich etwas so gut an andere anschleichen kann, aber selbst nie überrascht wird."
+
+msgid "spirain_description"
+msgstr "Wird das innere Feuer eines Irrlichtel schwach, macht seine Natur als Wassergeist es zu einem Spiregen."
+
+msgid "spoilurm_description"
+msgstr "Apfaul tarnen sich als Äpfel und warten in Bäumen auf ahnungslose Beute."
+
+msgid "sprightly_description"
+msgstr "Eine scheue Pflanze, die den Kopf aus der Erde steckt, um Wasser und Sonnenschein zu trinken."
+
+msgid "sprorm_description"
+msgstr "Kardinale schmilzt Federwurm ein und frisst es dann."
+
+msgid "spycozeus_description"
+msgstr "In Spycozeus nimmt das Flüstern des Waldes Gestalt an. Es denkt wie die Bäume."
+
+msgid "squabbit_description"
+msgstr "Um sich zu beweisen, kämpfen sie mit Zähnen und Klauen selbst um die kleinste Kleinigkeit."
+
+msgid "squink_description"
+msgstr "Es ist nach dem Geräusch benannt, das es macht, wenn ihm die Tinte ausgeht."
+
+msgid "statursus_description"
+msgstr "Statursus hat gelernt, seine Gefühle in eine einzige reine Flamme zu lenken. Schon ihr Anblick versetzt andere in Trance."
+
+msgid "stegofor_description"
+msgstr "Ist es Zeit für die Verwandlung, zieht Stegofor in großen Herden auf uralten Pfaden und frisst alles kahl, was am Weg wächst."
+
+msgid "stomic_description"
+msgstr "Stomic ist radioaktiv, doch strahlungsfeste Bakterien wie Glomon können ihm trotzdem gefährlich werden."
+
+msgid "stonifly_description"
+msgstr "Der feste, steinharte Panzer von Fliegestein ist eine natürliche Rüstung, und mit seinen durchsichtigen Flügeln fliegt es flink."
+
+msgid "strella_description"
+msgstr "Seine Schwänze locken Insekten an, die hineinbeißen und dann festhängen."
+
+msgid "sumchon_description"
+msgstr "Mit seinem Gewicht bringt es viel größere Gegner zu Fall. Es ist so dicht wie ein Stern."
+
+msgid "tadcool_description"
+msgstr "Es quakt, um Menschen zu warnen, wenn sie dünnem Eis zu nahe kommen."
+
+msgid "tarpeur_description"
+msgstr "Sie ruhen und wachsen. Und sie wachsen und ruhen. Nur selten ruhen sie, ohne zu wachsen, oder wachsen, ohne zu ruhen."
+
+msgid "taupypus_description"
+msgstr "Gleich nach der Geburt sticht die Mutter einem Taupypus die Augen auf. So brennen sie nie, wenn es ins Wasser taucht."
+
+msgid "teddisun_description"
+msgstr "Teddisun betet die Sonne an. Man sieht es nie ohne sein Sonnenspielzeug."
+
+msgid "tetrchimp_description"
+msgstr "Es saugt jede Information auf, die ihm begegnet, und plappert ununterbrochen alles der Reihe nach aus, was es gelernt hat."
+
+msgid "thumpurn_description"
+msgstr "Mit den Fäusten verprügeln sie ihre Feinde, und mit den Füßen stampfen sie auf den Boden, um zu warnen."
+
+msgid "tigrock_description"
+msgstr "Es heißt, es habe sich selbst erfinden müssen, weil niemand eine Entwicklung für es entworfen hatte."
+
+msgid "tikoal_description"
+msgstr "Es ist der Wächter eines Waldvolkes, hält Wache und schlichtet Streit."
+
+msgid "tikorch_description"
+msgstr "Es vermittelt zwischen Wald und Vulkan, zwischen Sonne und Erde."
+
+msgid "tobishimi_description"
+msgstr "Tobishimi legen Unmengen Eier und tragen sie zum Schutz unter dem Kinn, bis sie beim nächsten Vollmond schlüpfen."
+
+msgid "tornicane_description"
+msgstr "Tornikan vereint die Kraft von Tornado und Orkan. Es ist eine lebende Naturgewalt und kann für alle, die auf Regen hoffen, Rettung oder Verderben sein."
+
+msgid "toucanary_description"
+msgstr "Tukanari hat nur deshalb so bunte Federn, weil es zwischen Blumen aufgewachsen ist."
+
+msgid "toufigel_description"
+msgstr "Es sieht aus wie ein flauschiges Insekt, ist aber ein Reptil mit einem Mantel aus weichem Schnee."
+
+msgid "tourbidi_description"
+msgstr "Wo man einen Kreis aus Pilzen oder Klee findet, haben Tourbidi getanzt."
+
+msgid "toxiris_description"
+msgstr "Es ist ungeheuer stark und vergiftet alles, was sich ihm in den Weg stellt."
+
+msgid "trapsnap_description"
+msgstr "Sein Kopf ist der einzige Teil seines Körpers, der mit dem Alter nicht wächst."
+
+msgid "trojerror_description"
+msgstr "Trojerror tarnt sich als harmloser Code oder echte Software. Einmal im Netzwerk, kann es alles tun, was auch ein echter Nutzer kann: einzahlen, abheben und löschen."
+
+msgid "tsushimi_description"
+msgstr "Man nennt die fleischigen Platten von Tsushimi manchmal seine Rüstung, dabei sind sie weicher als seine Haut. Wozu sie dienen, weiß niemand."
+
+msgid "tumblebee_description"
+msgstr "Es baut kugelrunde Stöcke, in denen es herumkullert und vor Lachen summt."
+
+msgid "tumbledillo_description"
+msgstr "Purzeldillo sind auf mystische Weise mit einer bestimmten Straße verbunden und verteidigen sie gegen jeden, der sich daran zu schaffen macht, sogar gegen Bautrupps, die Schlaglöcher flicken."
+
+msgid "tumblequill_description"
+msgstr "Purzigel rollt die Landstraßen entlang und sammelt aus dem Müll am Straßenrand Nützliches für sein Nest."
+
+msgid "tumbleworm_description"
+msgstr "Sind sie aus ihren Wabeneiern herausgewachsen, plumpsen sie mit dem Gesicht voran auf den Boden."
+
+msgid "turnipper_description"
+msgstr "Wird ein Feld den Krähen, Heuschrecken und Mäusen überlassen, gräbt sich manchmal ein Rübeißer aus der Erde, um die Ernte zu verteidigen."
+
+msgid "tux_description"
+msgstr "Tux fühlt sich in arktischer Kälte am wohlsten. Schwächere Beute erlegt es, indem es sich daraufstürzt; stärkerer knackt es Panzer und Rüstung, indem es sie übers Eis gegen harte Felsen schlittern lässt."
+
+msgid "tweesher_description"
+msgstr "Je kälter es ist, desto härter wird sein Schnabel. Unter null Grad ist er härter als Diamant."
+
+msgid "uf0_description"
+msgstr "Dieses seltsame Wesen wird von Tönen angezogen, die zu hoch für menschliche Ohren sind."
+
+msgid "uglip_description"
+msgstr "Wird es zu schnell aus seinem Zuhause in der Tiefsee gezogen, schwillt Uglip auf und hat Schmerzen."
+
+msgid "uneye_description"
+msgstr "Ungesicht lauert in den Schatten, ganz am Rand des Blickfelds."
+
+msgid "uprout_description"
+msgstr "Ist es ausgewachsen, lösen sich seine Ohren und werden zu Flügeln, mit denen es in die Bäume über seinem Keimplatz fliegt."
+
+msgid "urcheedle_description"
+msgstr "Es kann sich weder bewegen noch angreifen, also sitzt es still und betet, dass sich der Gegner an seinen vielen Nadeln verletzt."
+
+msgid "urcine_description"
+msgstr "Kommt ein Furnursus ohne inneres Feuer zur Welt, wird es als Urcine im Wald ausgesetzt."
+
+msgid "vamporm_description"
+msgstr "Es dürstet nach Blut, muss sich aber mit Baumsaft begnügen."
+
+msgid "velocitile_description"
+msgstr "Es kann sogar eine Kugel überholen, aber erst, wenn es warmgelaufen ist."
+
+msgid "vigueur_description"
+msgstr "Vigueur wetteifern, wer den schwersten Stein heben kann. Ist einer zu schwer, zerquetscht er sie und verstreut dabei Tarpeur-Samen."
+
+msgid "virware_description"
+msgstr "Virware schlummert meist, bis das Opfer es selbst weckt, etwa durch eine verseuchte App oder einen infizierten Link. Dann kann Virware alles Mögliche anstellen."
+
+msgid "vivicinder_description"
+msgstr "Es nistet in Feuern, die lange brennen: in selbst entfachten oder in Gedenkfeuern, Schmieden und Glashütten."
+
+msgid "vividactil_description"
+msgstr "In alten Zeiten stand das Jahr des Vividactil für Erneuerung und die Rückkehr der Ordnung."
+
+msgid "vivipere_description"
+msgstr "Im Sommer schlüpfen sie in großer Zahl, doch der Rest ihres Lebens ist ein Rätsel."
+
+msgid "viviphyta_description"
+msgstr "Es ist der König der Schlangen, oder hält sich zumindest dafür."
+
+msgid "vivisource_description"
+msgstr "Die Quelle, die es sich als Heim aussucht, schmeckt immer seltsam nach Zwiebeln."
+
+msgid "viviteel_description"
+msgstr "Es nimmt die Rüstung eines gefallenen Kriegers und macht daraus seinen Panzer."
+
+msgid "vivitrans_description"
+msgstr "Die Kälte schärft den Verstand von Vivitrans wie eine Klinge."
+
+msgid "vivitron_description"
+msgstr "Frühe Philosophen führten Vivitron als Beweis an, dass sich Naturgewalten zähmen und lenken lassen."
+
+msgid "volcoli_description"
+msgstr "Es ist der Geist eines Waldes. Sein Haar wechselt mit den Jahreszeiten."
+
+msgid "volconey_description"
+msgstr "Stampfen Vulkaninchen mit ihren riesigen Füßen auf die Erde, rufen sie immer mehr Stampfling und Vulkaninchen in den Bau. Stampfen genug von ihnen gleichzeitig, soll das Vulkanausbrüche auslösen."
+
+msgid "vulpyre_description"
+msgstr "Wie es sich entwickelt und lebt, ist ein Rätsel. Manchmal sieht man es in der Nähe von Vulkanen."
+
+msgid "waysprite_description"
+msgstr "Es heißt, Zweifrost entstehen, wenn ein Mensch vor einer schweren Entscheidung steht."
+
+msgid "weavifly_description"
+msgstr "Wenn es schwer an seinen Eiern trägt, kann es nicht mehr fliegen."
+
+msgid "weedlantis_description"
+msgstr "Es heißt, eine uralte Hochkultur habe Tanglantis als Ratgeber gehabt, bevor sie im Meer versank."
+
+msgid "weedsea_description"
+msgstr "Einmal im Jahr wird es unter Wasser von Wasser-Tuxemon wie Shrab bestäubt."
+
+msgid "wendigger_description"
+msgstr "Man sagt, aus Toten, die nicht richtig bestattet wurden, kann ein Wendigräber wachsen."
+
+msgid "windeye_description"
+msgstr "Wie ein mächtiger Baum pflanzt sich Windrada auf Hügelkuppen, um Sonne und Wind aufzusaugen. Aufgeladen zieht es weiter zu einem anderen Ort unter freiem Himmel."
+
+msgid "wolffsky_description"
+msgstr "Dieses Tuxemon ist sehr freundlich. Viele gehen mit Wolffsky auf die Jagd."
+
+msgid "wolololl_description"
+msgstr "Die spitzen Stacheln von Wolololl tragen ein tödliches Gift."
+
+msgid "woodoor_description"
+msgstr "Brennt ein Spukhaus nieder, bleibt manchmal nur die Haustür übrig. Daraus wird ein Poltür, das davonhüpft und sich ein neues Zuhause sucht."
+
+msgid "wrougon_description"
+msgstr "Jedes Schmiedrak kommt mit einem Rostfleck zur Welt, der größer ist als der seiner Eltern."
+
+msgid "yamada_description"
+msgstr "Geister gelten als Spaßvögel, doch Yamada nehmen das Gesetz ernst. Gutes Benehmen ist ihnen sogar wichtiger als Körperkraft."
+
+msgid "yiinaang_description"
+msgstr "Es entstand, als zum ersten Mal ein Stern in ein Schwarzes Loch stürzte."
+
+msgid "ziggurat_description"
+msgstr "Kein Labyrinth kann Ziggurat festhalten. Es schmückt sein Nest mit Ritzbildern aller Irrgärten, die es im Lauf der Jahre durchquert hat."
+
+msgid "zunna_description"
+msgstr "Das fröhliche Zunna saugt alles Essen, das es findet, in seinen Magen."

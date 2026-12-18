@@ -525,6 +525,22 @@
     "EnumValues": {}
   },
   {
+    "DisplayName": "Wild monsters raid crops",
+    "Category": "Tuxemon Wilds:stadia_controller",
+    "Subcategory": "Wild Monsters:pets:4",
+    "Description": "While you are near, a wild monster now and then sneaks up to your drying racks and unfenced fields and nibbles. Fences and guard posts keep them off; they never come while you are away.",
+    "Keywords": "raiders",
+    "FieldName": "raiders",
+    "InputType": "checkbox",
+    "ParamFieldName": "raiders",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "true",
+    "EnumValues": {
+      "False": "false",
+      "True": "true"
+    }
+  },
+  {
     "DisplayName": "Claiming gyms",
     "Category": "Tuxemon Wilds:stadia_controller",
     "Subcategory": "Players:groups:5",

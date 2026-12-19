@@ -609,6 +609,39 @@
     }
   },
   {
+    "DisplayName": "Gyms and contests",
+    "Category": "Tuxemon Wilds:stadia_controller",
+    "Subcategory": "Players:groups:5",
+    "Description": "Which paths the world has: gyms with badges, contest halls with ribbons, or both. With only one, the trainer rank and the ships' passes come from that path alone. Meant for a new world: it changes which towns have which hall. Takes effect after a restart.",
+    "Keywords": "paths",
+    "FieldName": "paths",
+    "InputType": "enum",
+    "ParamFieldName": "paths",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "both",
+    "EnumValues": {
+      "both": "Both",
+      "gyms": "Only gyms",
+      "contests": "Only contests"
+    }
+  },
+  {
+    "DisplayName": "Where monsters live",
+    "Category": "Tuxemon Wilds:stadia_controller",
+    "Subcategory": "Players:groups:5",
+    "Description": "When the Tuxepedia tells where a species lives (its biomes, and the explored land where it lives on the world map): once a player has caught one, or already once they have seen one.",
+    "Keywords": "dex,where",
+    "FieldName": "dex_where",
+    "InputType": "enum",
+    "ParamFieldName": "dex_where",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "caught",
+    "EnumValues": {
+      "caught": "Once caught",
+      "seen": "Once seen"
+    }
+  },
+  {
     "DisplayName": "Monster trades need a machine",
     "Category": "Tuxemon Wilds:stadia_controller",
     "Subcategory": "Players:groups:5",

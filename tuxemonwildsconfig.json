@@ -254,6 +254,30 @@
     "EnumValues": {}
   },
   {
+    "DisplayName": "Starter village's climate",
+    "Category": "Tuxemon Wilds:stadia_controller",
+    "Subcategory": "World:globe:2",
+    "Description": "Where the starter village stands: random (the seed picks, the mild lands more often) or in a land of your choice, the nearest one to the start. Meant for a new world: it moves the village. Takes effect after a restart.",
+    "Keywords": "village,biome",
+    "FieldName": "village_biome",
+    "InputType": "enum",
+    "ParamFieldName": "village_biome",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "random",
+    "EnumValues": {
+      "random": "Random",
+      "grassland": "Grassland",
+      "forest": "Forest",
+      "flower_meadow": "Flower meadow",
+      "conifer_forest": "Conifer forest",
+      "steppe": "Steppe",
+      "desert": "Desert",
+      "snowfield": "Snowfield",
+      "bamboo_forest": "Bamboo forest",
+      "willow_swamp": "Willow swamp"
+    }
+  },
+  {
     "DisplayName": "League name",
     "Category": "Tuxemon Wilds:stadia_controller",
     "Subcategory": "World:globe:2",
@@ -642,6 +666,21 @@
     }
   },
   {
+    "DisplayName": "Floors of houses",
+    "Category": "Tuxemon Wilds:stadia_controller",
+    "Subcategory": "Players:groups:5",
+    "Description": "How many floors a house built of blocks may have, the ground floor included. 1: no upper floors. Takes effect after a restart.",
+    "Keywords": "build,floors",
+    "FieldName": "build_floors",
+    "InputType": "number",
+    "ParamFieldName": "build_floors",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "4",
+    "EnumValues": {},
+    "MinValue": "1",
+    "MaxValue": "9"
+  },
+  {
     "DisplayName": "Monster trades need a machine",
     "Category": "Tuxemon Wilds:stadia_controller",
     "Subcategory": "Players:groups:5",
@@ -741,22 +780,6 @@
     "ParamFieldName": "egg_needs_device",
     "IncludeInCommandLine": false,
     "DefaultValue": "false",
-    "EnumValues": {
-      "False": "false",
-      "True": "true"
-    }
-  },
-  {
-    "DisplayName": "King Alphur",
-    "Category": "Tuxemon Wilds:stadia_controller",
-    "Subcategory": "Players:groups:5",
-    "Description": "A knight on the starter village's square who explains what this alpha offers. Takes effect after a restart.",
-    "Keywords": "alpha,guide",
-    "FieldName": "alpha_guide",
-    "InputType": "checkbox",
-    "ParamFieldName": "alpha_guide",
-    "IncludeInCommandLine": false,
-    "DefaultValue": "true",
     "EnumValues": {
       "False": "false",
       "True": "true"

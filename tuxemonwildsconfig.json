@@ -104,6 +104,21 @@
     "EnumValues": {}
   },
   {
+    "DisplayName": "Backups",
+    "Category": "Tuxemon Wilds:stadia_controller",
+    "Subcategory": "Server:dns:1",
+    "Description": "How many copies of the world's saves are kept, one made at every start and one a day. 0: none.",
+    "Keywords": "backups",
+    "FieldName": "backups",
+    "InputType": "number",
+    "ParamFieldName": "backups",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "5",
+    "EnumValues": {},
+    "MinValue": "0",
+    "MaxValue": "50"
+  },
+  {
     "DisplayName": "World type",
     "Category": "Tuxemon Wilds:stadia_controller",
     "Subcategory": "World:globe:2",
@@ -450,23 +465,6 @@
     "EnumValues": {}
   },
   {
-    "DisplayName": "Wild monsters in tall grass",
-    "Category": "Tuxemon Wilds:stadia_controller",
-    "Subcategory": "Wild Monsters:pets:4",
-    "Description": "Spots: wild monsters walk around where they live. Random: a monster jumps out while walking. Both. Takes effect after a restart.",
-    "Keywords": "grass,encounters",
-    "FieldName": "grass_encounters",
-    "InputType": "enum",
-    "ParamFieldName": "grass_encounters",
-    "IncludeInCommandLine": false,
-    "DefaultValue": "spots",
-    "EnumValues": {
-      "spots": "Spots",
-      "random": "Random",
-      "both": "Both"
-    }
-  },
-  {
     "DisplayName": "Level ring width",
     "Category": "Tuxemon Wilds:stadia_controller",
     "Subcategory": "Wild Monsters:pets:4",
@@ -565,10 +563,10 @@
     }
   },
   {
-    "DisplayName": "Claiming gyms",
+    "DisplayName": "Claiming gyms and halls",
     "Category": "Tuxemon Wilds:stadia_controller",
     "Subcategory": "Players:groups:5",
-    "Description": "Who may claim an empty gym. League winners: whoever has every badge of the league. Everyone. Chosen by admins: whoever an admin allowed with /gymright.",
+    "Description": "Who may claim an empty gym or contest hall. League winners: whoever has every badge of the league or every ribbon of the contest circuit. Everyone. Chosen by admins: whoever an admin allowed with /gymright.",
     "Keywords": "gym,claims",
     "FieldName": "gym_claims",
     "InputType": "enum",

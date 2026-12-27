@@ -46,4 +46,4 @@ body:
     id: pictures
     attributes:
       label: Screenshots, videos or the log
-      description: Drag files in here. On Windows the log is in %APPDATA%\Godot\app_userdata\tuxemon-survival\logs.
+      description: Drag files in here. On Windows the log is in %APPDATA%\Tuxemon Wilds\logs.

@@ -583,7 +583,7 @@
     "DisplayName": "Taking over gyms",
     "Category": "Tuxemon Wilds:stadia_controller",
     "Subcategory": "Players:groups:5",
-    "Description": "Whoever holds every badge of a further continent's league may challenge one of its gym leaders to a takeover battle and lead the gym on a win. Never on the home continent.",
+    "Description": "Whoever holds every badge of a further continent's league may challenge one of its gym leaders to a takeover battle and lead the gym on a win; the same goes for the ribbons and contest halls there. Never on the home continent.",
     "Keywords": "gym,takeover",
     "FieldName": "gym_takeover",
     "InputType": "checkbox",

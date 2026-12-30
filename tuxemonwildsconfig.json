@@ -664,6 +664,23 @@
     }
   },
   {
+    "DisplayName": "How monsters evolve",
+    "Category": "Tuxemon Wilds:stadia_controller",
+    "Subcategory": "Players:groups:5",
+    "Description": "What the Tuxepedia says about how a caught monster evolves. Clue: a hint like \"only when it is very strong\". Exact: the level and all other conditions. Nothing: players find out on their own.",
+    "Keywords": "evolution,hints",
+    "FieldName": "evolution_hints",
+    "InputType": "enum",
+    "ParamFieldName": "evolution_hints",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "clue",
+    "EnumValues": {
+      "clue": "A clue",
+      "exact": "Exact",
+      "off": "Nothing"
+    }
+  },
+  {
     "DisplayName": "Floors of houses",
     "Category": "Tuxemon Wilds:stadia_controller",
     "Subcategory": "Players:groups:5",

@@ -1,0 +1,93 @@
+[
+  {
+    "DisplayName": "Server Port",
+    "Category": "Account service:badge",
+    "Subcategory": "Mails:mail:1",
+    "Description": "The UDP port players connect to (AMP's port list).",
+    "Keywords": "port",
+    "FieldName": "$ServerPort",
+    "InputType": "number",
+    "Hidden": true,
+    "ParamFieldName": "port",
+    "IncludeInCommandLine": false,
+    "EnumValues": {}
+  },
+  {
+    "DisplayName": "Mail server",
+    "Category": "Account service:badge",
+    "Subcategory": "Mails:mail:1",
+    "Description": "The server that sends the mails, over TLS (port 465). Takes effect after a restart.",
+    "Keywords": "mail,server",
+    "FieldName": "mail_server",
+    "InputType": "text",
+    "ParamFieldName": "mail_server",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "smtp.gmail.com",
+    "EnumValues": {}
+  },
+  {
+    "DisplayName": "Mail server's port",
+    "Category": "Account service:badge",
+    "Subcategory": "Mails:mail:1",
+    "Description": "465 for nearly every provider. Takes effect after a restart.",
+    "Keywords": "mail,port",
+    "FieldName": "mail_port",
+    "InputType": "number",
+    "ParamFieldName": "mail_port",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "465",
+    "EnumValues": {}
+  },
+  {
+    "DisplayName": "Mail address",
+    "Category": "Account service:badge",
+    "Subcategory": "Mails:mail:1",
+    "Description": "The address the codes are sent from. Takes effect after a restart.",
+    "Keywords": "mail,user",
+    "FieldName": "mail_user",
+    "InputType": "text",
+    "ParamFieldName": "mail_user",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "",
+    "EnumValues": {}
+  },
+  {
+    "DisplayName": "Mail password",
+    "Category": "Account service:badge",
+    "Subcategory": "Mails:mail:1",
+    "Description": "For Gmail an app password (16 letters), not the account's own one. Takes effect after a restart.",
+    "Keywords": "mail,password",
+    "FieldName": "mail_password",
+    "InputType": "password",
+    "ParamFieldName": "mail_password",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "",
+    "EnumValues": {}
+  },
+  {
+    "DisplayName": "Server Download Link (Linux)",
+    "Category": "Updates",
+    "Subcategory": "Server Updates:build:-1",
+    "Description": "Where Update gets the server (tuxemon-survival-server-linux.zip) from. The default is always the newest release; another direct link to such a zip runs that one instead. Press Update after changing it: the program is replaced, the world stays.",
+    "Keywords": "download,url,update,release,zip",
+    "FieldName": "ServerDownloadURL",
+    "InputType": "url",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "https://github.com/Burgersim/tuxemon-wilds/releases/latest/download/tuxemon-survival-server-linux.zip",
+    "Placeholder": "https://github.com/Burgersim/tuxemon-wilds/releases/latest/download/tuxemon-survival-server-linux.zip",
+    "EnumValues": {}
+  },
+  {
+    "DisplayName": "Server Download Link (Windows)",
+    "Category": "Updates",
+    "Subcategory": "Server Updates:build:-1",
+    "Description": "Where Update gets the server (tuxemon-survival-server-windows.zip) from. The default is always the newest release; another direct link to such a zip runs that one instead. Press Update after changing it: the program is replaced, the world stays.",
+    "Keywords": "download,url,update,release,zip",
+    "FieldName": "ServerDownloadURLWindows",
+    "InputType": "url",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "https://github.com/Burgersim/tuxemon-wilds/releases/latest/download/tuxemon-survival-server-windows.zip",
+    "Placeholder": "https://github.com/Burgersim/tuxemon-wilds/releases/latest/download/tuxemon-survival-server-windows.zip",
+    "EnumValues": {}
+  }
+]

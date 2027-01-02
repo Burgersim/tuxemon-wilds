@@ -1,0 +1,9 @@
+[
+  {
+    "Protocol": "UDP",
+    "Port": 7790,
+    "Ref": "ServerPort",
+    "Name": "Account Port",
+    "Description": "Where games log in, encrypted (ENet with DTLS)."
+  }
+]
